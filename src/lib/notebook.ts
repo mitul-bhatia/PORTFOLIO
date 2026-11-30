@@ -135,9 +135,8 @@ function voiced(text: string, mood: SiteMood): string {
 // ─── Record ──────────────────────────────────────────────────────────────────
 
 const aegis = getProjectBySlug('aegis');
-const AEGIS_LATENCY = aegis?.metrics?.[0]?.value ?? '<24ms';
-const AEGIS_RECALL = aegis?.metrics?.[1]?.value ?? '99.8%';
-const AEGIS_AGENTS = aegis?.metrics?.[2]?.value ?? '7';
+const AEGIS_AGENTS = aegis?.metrics?.[0]?.value ?? '4';
+const AEGIS_TESTS = aegis?.metrics?.[1]?.value ?? '6';
 
 function projectAnswer(slug: string): LocalAnswer | null {
   const project = getProjectBySlug(slug);
@@ -159,7 +158,7 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
 
   if (/\bjealous\b|\benvy\b/.test(query)) {
     return {
-      text: `AEGIS documents ${AEGIS_LATENCY} guardrail latency and ${AEGIS_RECALL} injection recall with ${AEGIS_AGENTS} cooperating agents. Raindeer was a 10-agent system. It is annoyingly solid for a student folio.`,
+      text: `AEGIS runs ${AEGIS_AGENTS} cooperating agents with ${AEGIS_TESTS} backend test modules. Raindeer was a five-agent pipeline. It is annoyingly solid for a student folio.`,
       actions: [
         { type: 'navigate', path: '/work/aegis', label: 'Inspect AEGIS', target: 'metrics' },
         { type: 'navigate', path: '/work', label: 'Industry work', target: 'experience' },
@@ -168,7 +167,7 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
   }
   if (/\b(hype|fan|cheer|praise)\b/.test(query)) {
     return {
-      text: `Start with AEGIS: ${AEGIS_AGENTS} agents, ${AEGIS_RECALL} injection recall, guardrail latency ${AEGIS_LATENCY}. Then Flately and Agrovers. He built all three and they all work.`,
+      text: `Start with AEGIS: ${AEGIS_AGENTS} agents and ${AEGIS_TESTS} backend test modules. Then Flately and Agrovers. He built all three and they all work.`,
       actions: [
         { type: 'navigate', path: '/work', label: 'See the flagships', target: 'lead-case-studies' },
         { type: 'navigate', path: '/contact', label: 'Contact Mitul', target: 'contact' },
@@ -177,7 +176,7 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
   }
   if (/\b(brag|flex|show off|show-off|bragger|stats|strongest proof)\b/.test(query)) {
     return {
-      text: `AEGIS: ${AEGIS_LATENCY} guardrail latency, ${AEGIS_RECALL} injection recall, ${AEGIS_AGENTS} cooperating agents. Plus Raindeer's 10-agent work, the Kolably backend internship, and a degree at ${PROFILE.school}.`,
+      text: `AEGIS: ${AEGIS_AGENTS} cooperating agents and ${AEGIS_TESTS} backend test modules. Plus Raindeer's five-agent pipeline, the Kolably software and QA role, and a degree at ${PROFILE.school}.`,
       actions: [
         { type: 'navigate', path: '/about', label: 'Check credentials', target: 'about' },
         { type: 'open_resume', label: 'Open résumé' },
@@ -205,7 +204,7 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
 
   if (includesAny(query, ['look at first', 'open first', 'start with', 'best project', 'strongest project', 'highlight', 'first'])) {
     return {
-      text: `Start with AEGIS. It is the clearest end-to-end example of his work: ${AEGIS_AGENTS} cooperating agents, an inspectable security pipeline, guardrail latency ${AEGIS_LATENCY}, and ${AEGIS_RECALL} documented prompt-injection recall.`,
+      text: `Start with AEGIS. It is the clearest end-to-end example of his work: ${AEGIS_AGENTS} cooperating agents, an inspectable security pipeline and ${AEGIS_TESTS} backend test modules.`,
       actions: [{ type: 'navigate', path: '/work/aegis', label: 'Start with AEGIS', target: 'metrics' }],
     };
   }
@@ -220,7 +219,7 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
   }
   if (includesAny(query, ['experience', 'intern', 'interned', 'internship', 'kolably', 'raindeer', 'company', 'startup', 'worked'])) {
     return {
-      text: 'He was a backend-focused Software Developer Intern at Kolably and AI Agents Lead at Raindeer.social, working on a 10-agent system built with CrewAI and LangGraph. He was also selected for the AI Studio cohort at Newton School of Technology.',
+      text: 'He was a Software Developer and QA Tester at Kolably and a Core AI Contributor at Raindeer.social, on a five-agent pipeline. He was also selected for the AI Studio cohort at Newton School of Technology.',
       actions: [{ type: 'navigate', path: '/work', label: 'See experience', target: 'experience' }],
     };
   }
@@ -364,7 +363,7 @@ export function intentReply(input: AskInput): NotebookReply | null {
       lane: 'record',
       mood: 'jealous',
       reaction: 'sulk',
-      text: `Excuse me? I have his entire record memorised. Can ChatGPT tell you AEGIS hits ${AEGIS_LATENCY} guardrail latency? Didn't think so. Hmph.`,
+      text: `Excuse me? I have his entire record memorised. Can ChatGPT tell you AEGIS runs ${AEGIS_AGENTS} agents against ${AEGIS_TESTS} test modules? Didn't think so. Hmph.`,
       actions: [{ type: 'navigate', path: '/work/aegis', label: 'Look at AEGIS', target: 'metrics' }],
     });
   }
@@ -445,7 +444,7 @@ export function intentReply(input: AskInput): NotebookReply | null {
       lane: 'record',
       mood: 'fan',
       reaction: 'happy',
-      text: 'Why does AEGIS need seven agents? Six guard against prompt injection. The seventh makes sure nobody sneaks in "sudo make me a coffee".',
+      text: 'Why does AEGIS need four agents? One finds it, one fixes it, one checks the fix, one opens the PR. Nobody gets to skip a step.',
       actions: [{ type: 'navigate', path: '/work/aegis', label: 'See how AEGIS works', target: 'pipeline' }],
     });
   }

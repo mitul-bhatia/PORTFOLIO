@@ -29,12 +29,12 @@ function AegisThreatLanes() {
     {
       id: 'benign',
       label: 'Benign payload',
-      detail: 'AST policy passes; guardrail short-circuits in <24ms with no isolation spin-up.',
+      detail: 'AST policy passes; the guardrail clears it without spinning up an isolated run.',
     },
     {
       id: 'injection',
       label: 'Injection attempt',
-      detail: 'Prompt-injection patterns routed to Threat Evaluator; 99.8% recall on held-out probes.',
+      detail: 'Prompt-injection patterns are routed to the Threat Evaluator and tested in the adversarial suite.',
     },
     {
       id: 'policy',

@@ -39,7 +39,7 @@ export const PILLARS: Pillar[] = [
     number: '03',
     title: 'Product Engineering',
     subtitle: 'Backend to Interface',
-    proof: 'Kolably and Flately connect backend APIs, real-time state, databases, and responsive product interfaces.',
+    proof: 'Flately connects backend APIs, real-time state, databases, and responsive product interfaces.',
     capabilities: [
       'FastAPI and Express services',
       'Redis Pub/Sub and WebSockets',

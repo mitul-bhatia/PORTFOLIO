@@ -33,15 +33,15 @@ export const PROJECTS: Project[] = [
     tag: 'Multi-Agent AI Security & Guardrail Engine',
     isFlagship: true,
     problem:
-      'An autonomous seven-agent security pipeline that detects, exploits, patches, and validates software vulnerabilities. It combines Semgrep static analysis, AST policy evaluation, prompt-injection guardrails, and isolated Docker execution.',
+      'A four-agent remediation pipeline. It triages Semgrep findings with AST awareness, writes a patch, reviews it and opens the pull request. Exploit checks run inside a locked-down Docker container.',
     stack: ['FastAPI', 'Python', 'LangChain', 'Semgrep', 'React', 'Next.js', 'Docker'],
     metrics: [
-      { label: 'Guardrail latency', value: '<24ms' },
-      { label: 'Injection recall', value: '99.8%' },
-      { label: 'Cooperating agents', value: '7' },
+      { label: 'Cooperating agents', value: '4' },
+      { label: 'Backend test modules', value: '6' },
+      { label: 'Sandbox', value: 'No network' },
     ],
     reflection:
-      'The project separates detection, exploitation, patching, and validation into explicit roles so the security workflow stays inspectable from end to end.',
+      'Finder, Engineer, Reviewer and PR Creator each have one job, so the path from a finding to a pull request can be read end to end.',
     nodes: [
       { id: '01', number: '01', label: 'Payload Ingest' },
       { id: '02', number: '02', label: 'Semgrep AST Scan' },

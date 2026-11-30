@@ -204,8 +204,8 @@ describe('pet intents', () => {
   });
 
   test('guard rejects invented numbers and employers', () => {
-    assert.equal(checkRecordAnswer('AEGIS runs at 12ms with 97% recall.').ok, false);
+    assert.equal(checkRecordAnswer('AEGIS runs at 12ms with 97% recall and 9 agents.').ok, false);
     assert.equal(checkRecordAnswer('He interned at Google.').ok, false);
-    assert.equal(checkRecordAnswer('AEGIS: <24ms latency, 99.8% recall, 7 agents..').ok, true);
+    assert.equal(checkRecordAnswer('AEGIS: 4 agents, 6 test modules..').ok, true);
   });
 });

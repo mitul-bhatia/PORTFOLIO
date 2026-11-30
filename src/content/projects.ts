@@ -106,6 +106,48 @@ export const PROJECTS: Project[] = [
     image: '/assets/projects/agrovers.jpg',
   },
   {
+    slug: 'hexarch',
+    title: 'HEXARCH',
+    tag: 'Harvard vs shared memory, in Verilog',
+    isFlagship: false,
+    problem:
+      'Can a CPU fetch an instruction and read data in the same cycle? We built a Harvard design and a shared-memory design around one controller and counted every cycle. On the demo program Harvard takes 4 cycles and shared memory takes 6. I did the top-level integration, the controller, the build, the report and the video.',
+    stack: ['Verilog', 'Icarus Verilog', 'GitHub Actions', 'LaTeX'],
+    githubUrl: 'https://github.com/mitul-bhatia/HEXARCH',
+  },
+  {
+    slug: 'readyroom',
+    title: 'Readyroom',
+    tag: 'Interview practice with a coach that listens',
+    isFlagship: false,
+    problem:
+      'Paste a job description and a resume, answer six questions out loud, and get scored feedback and a ranked study plan. Each question depends on how you answered the last one.',
+    stack: ['TypeScript', 'Groq', 'Web Speech'],
+    githubUrl: 'https://github.com/mitul-bhatia/readyroom-interview-accelerator',
+    liveUrl: 'https://vibes-tawny.vercel.app',
+  },
+  {
+    slug: 'card-fraud-triage',
+    title: 'Card Fraud Triage',
+    tag: 'Ranking odd transactions for a human to check',
+    isFlagship: false,
+    problem:
+      'Fewer than 2 in 1,000 transactions are fraud, so nobody can review them all. Two models learn only what normal spending looks like, a Gaussian mixture and an autoencoder, and the transactions that fit worst go to the top of the review queue. I was project lead for the team.',
+    stack: ['Python', 'scikit-learn', 'PyTorch', 'Jupyter'],
+    githubUrl: 'https://github.com/mitul-bhatia/t011-card-fraud-phase1',
+    liveUrl: 'https://mitul-bhatia.github.io/t011-card-fraud-phase1/',
+  },
+  {
+    slug: 'nyc-taxi-mlops',
+    title: 'NYC Taxi MLOps',
+    tag: 'A trip-time model taken to production shape',
+    isFlagship: false,
+    problem:
+      'A two-day lab: build the data, model and deploy pipelines for a trip-duration predictor, then operate it. The repo holds my decision records and a restore runbook.',
+    stack: ['Python', 'Terraform', 'Docker', 'GitHub Actions'],
+    githubUrl: 'https://github.com/mitul-bhatia/nyc-taxi-mlops-lab',
+  },
+  {
     slug: 'creditsense',
     title: 'CreditSense (CREDENCE)',
     tag: 'RBI Lending Compliance Engine',

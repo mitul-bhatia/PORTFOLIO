@@ -26,7 +26,6 @@ export interface Profile {
   degree: string;
   school: string;
   years: string;
-  cgpa: string;
   academicStatus: string;
   classXII: { school: string; percentage: string };
   classX: { school: string; percentage: string };
@@ -107,8 +106,7 @@ export const PROFILE: Profile = {
   degree: 'B.Tech in Artificial Intelligence',
   school: 'Newton School of Technology, Rishihood University',
   years: '2024 - 2028',
-  cgpa: '9.65 / 10.0',
-  academicStatus: 'Through Semester 4 · Currently in Semester 5',
+  academicStatus: 'Currently in Semester 5',
   classXII: {
     school: 'Shri Chetanya TechnoSchool',
     percentage: '80.2%',
@@ -162,16 +160,15 @@ export const PROFILE: Profile = {
   ],
   honors: [
     { title: 'Tata Data Visualisation', detail: 'Forage Job Simulation · Jan 2026' },
-    { title: 'Hacktoberfest Contributor', detail: 'Reviewed open-source pull requests' },
     { title: 'Mumbai Hacks', detail: 'Prototype and presentation participant' },
   ],
   heroStamp: "B.Tech AI · Newton School of Technology '28",
   positioning:
-    'I build agentic and full-stack systems with explicit state, measurable behavior, and interfaces people can understand.',
+    'I build AI and backend systems and I care whether they hold up. Below is the work I would show you first.',
   bio:
     'I am an AI and full-stack engineering student at Newton School of Technology, Rishihood University. My work spans agent orchestration, retrieval systems, backend APIs, and real-time product experiences.\n\nI care about the parts that make an AI system dependable: clear state, useful guardrails, grounded retrieval, and software that remains understandable after the demo.',
   resumeSummary:
-    'Backend and AI systems engineer with startup experience at Kolably and Raindeer.social, hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, holding a 9.65 CGPA at Newton School of Technology.',
+    'Backend and AI systems engineer with startup experience at Kolably and Raindeer.social, hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, studying AI at Newton School of Technology.',
   metaDescription:
     'Official portfolio of Mitul Bhatia (mitulb95) — AI and Full-Stack Engineer. Building agentic systems, LangGraph multi-agent workflows, RAG pipelines, FastAPI services, and production web applications.',
   openGraphDescription:

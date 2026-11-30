@@ -23,22 +23,22 @@
 
 :root {
   /* Ground */
-  --paper: #f1f3f4;
-  --paper-soft: #ffffff;
-  --elevated: #e3e6e8;
-  --ink: #14151a;
-  --muted: #54575f;
-  --rule: #c5cacd;
+  --paper: #f6f3ec;
+  --paper-soft: #fbf9f4;
+  --elevated: #ece7db;
+  --ink: #0b1f4b;
+  --muted: #4a5675;
+  --rule: #d2cab8;
 
   /* The four lines. `--*-ink` variants are for text on paper. */
-  --red: #d8002b;
-  --red-ink: #b80025;
-  --blue: #0057b8;
-  --blue-ink: #004a9e;
-  --green: #00843d;
-  --green-ink: #006b32;
-  --yellow: #ffb81c;
-  --yellow-ink: #7a5200;
+  --red: #ad8715;
+  --red-ink: #7d6209;
+  --blue: #1f3f8f;
+  --blue-ink: #17306f;
+  --green: #0f7b5f;
+  --green-ink: #0a5c47;
+  --yellow: #8f9bb8;
+  --yellow-ink: #3d4a6b;
 
   /* Default line for anything not on a project line. */
   --line: var(--ink);
@@ -53,7 +53,7 @@
   --accent-dark: var(--red-ink);
   --border-notebook: var(--rule);
   --plate: var(--ink);
-  --shadow-notebook: 0 1px 0 rgb(20 21 26 / 0.06), 0 18px 40px -22px rgb(20 21 26 / 0.35);
+  --shadow-notebook: 0 1px 0 rgb(11 31 75 / 0.06), 0 18px 40px -22px rgb(11 31 75 / 0.30);
 
   --measure: 66ch;
   --dur-1: 120ms;
@@ -70,7 +70,7 @@
 .line-red {
   --line: var(--red);
   --line-ink: var(--red-ink);
-  --on-line: #ffffff;
+  --on-line: var(--ink);
 }
 .line-blue {
   --line: var(--blue);

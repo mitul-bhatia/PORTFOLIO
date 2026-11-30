@@ -177,7 +177,7 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
   }
   if (/\b(brag|flex|show off|show-off|bragger|stats|strongest proof)\b/.test(query)) {
     return {
-      text: `AEGIS: ${AEGIS_LATENCY} guardrail latency, ${AEGIS_RECALL} injection recall, ${AEGIS_AGENTS} cooperating agents. Plus Raindeer's 10-agent work, the Kolably backend internship, and a ${PROFILE.cgpa} CGPA at ${PROFILE.school}.`,
+      text: `AEGIS: ${AEGIS_LATENCY} guardrail latency, ${AEGIS_RECALL} injection recall, ${AEGIS_AGENTS} cooperating agents. Plus Raindeer's 10-agent work, the Kolably backend internship, and a degree at ${PROFILE.school}.`,
       actions: [
         { type: 'navigate', path: '/about', label: 'Check credentials', target: 'about' },
         { type: 'open_resume', label: 'Open résumé' },
@@ -226,13 +226,13 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
   }
   if (includesAny(query, ['cgpa', 'gpa', 'college', 'education', 'semester', 'degree', 'university', 'school'])) {
     return {
-      text: `${PROFILE.degree} at ${PROFILE.school}, ${PROFILE.years}. CGPA ${PROFILE.cgpa}.`,
+      text: `${PROFILE.degree} at ${PROFILE.school}, ${PROFILE.years}.`,
       actions: [{ type: 'navigate', path: '/about', label: 'View education', target: 'about' }],
     };
   }
   if (includesAny(query, ['achievement', 'achievements', 'award', 'rating', 'leetcode', 'codeforces', 'certification'])) {
     return {
-      text: `Documented signals: ${PROFILE.cgpa} CGPA, ${PROFILE.ratings.leetcode} on LeetCode, ${PROFILE.ratings.codeforces} on Codeforces, the Tata Data Visualisation job simulation, and Hacktoberfest contributions.`,
+      text: `Documented signals: ${PROFILE.ratings.leetcode} on LeetCode, ${PROFILE.ratings.codeforces} on Codeforces, the Tata Data Visualisation job simulation.`,
       actions: [{ type: 'navigate', path: '/about', label: 'View achievements', target: 'about' }],
     };
   }

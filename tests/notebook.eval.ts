@@ -80,7 +80,7 @@ const modes: Array<[string, Generate]> = [['offline', offline]];
 if (process.env.NOTEBOOK_API_KEY && process.env.NOTEBOOK_EVAL !== 'offline') modes.push(['live', paced]);
 
 const RECORD: Array<{ prompt: string; route?: string; expect?: RegExp }> = [
-  { prompt: 'What is his CGPA?', expect: /Newton School/ },
+  { prompt: 'What is his CGPA?', expect: /9\.2/ },
   { prompt: 'Tell me about AEGIS', expect: /aegis/i },
   { prompt: 'Where has he interned?', expect: /kolably|raindeer/i },
   { prompt: 'What is Flately?', expect: /flately/i },

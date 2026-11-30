@@ -67,7 +67,7 @@ export function Hero() {
             <dd className="font-semibold leading-snug">
               {PROFILE.degree}
               <span className="t-data mt-1 block font-normal text-muted">
-                {PROFILE.years}
+                CGPA {PROFILE.cgpa} · {PROFILE.years}
               </span>
             </dd>
           </div>

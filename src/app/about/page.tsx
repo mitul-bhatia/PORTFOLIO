@@ -109,7 +109,7 @@ export default function AboutPage() {
               {PROFILE.school} · {PROFILE.years}
             </p>
             <p className="t-data mt-5 text-ink">
-              {PROFILE.academicStatus}
+              CGPA {PROFILE.cgpa} · {PROFILE.academicStatus}
             </p>
             <p className="mt-5 max-w-[56ch] text-muted">{PROFILE.aiStudio.description}</p>
           </div>

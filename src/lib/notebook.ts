@@ -225,13 +225,13 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
   }
   if (includesAny(query, ['cgpa', 'gpa', 'college', 'education', 'semester', 'degree', 'university', 'school'])) {
     return {
-      text: `${PROFILE.degree} at ${PROFILE.school}, ${PROFILE.years}.`,
+      text: `${PROFILE.degree} at ${PROFILE.school}, ${PROFILE.years}. CGPA ${PROFILE.cgpa}.`,
       actions: [{ type: 'navigate', path: '/about', label: 'View education', target: 'about' }],
     };
   }
   if (includesAny(query, ['achievement', 'achievements', 'award', 'rating', 'leetcode', 'codeforces', 'certification'])) {
     return {
-      text: `Documented signals: ${PROFILE.ratings.leetcode} on LeetCode, ${PROFILE.ratings.codeforces} on Codeforces, the Tata Data Visualisation job simulation.`,
+      text: `Documented signals: ${PROFILE.cgpa} CGPA, ${PROFILE.ratings.leetcode} on LeetCode, ${PROFILE.ratings.codeforces} on Codeforces, the Tata Data Visualisation job simulation.`,
       actions: [{ type: 'navigate', path: '/about', label: 'View achievements', target: 'about' }],
     };
   }

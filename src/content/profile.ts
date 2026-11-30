@@ -26,6 +26,7 @@ export interface Profile {
   degree: string;
   school: string;
   years: string;
+  cgpa: string;
   academicStatus: string;
   classXII: { school: string; percentage: string };
   classX: { school: string; percentage: string };
@@ -106,6 +107,7 @@ export const PROFILE: Profile = {
   degree: 'B.Tech in Artificial Intelligence',
   school: 'Newton School of Technology, Rishihood University',
   years: '2024 - 2028',
+  cgpa: '9.2 / 10.0',
   academicStatus: 'Currently in Semester 5',
   classXII: {
     school: 'Shri Chetanya TechnoSchool',
@@ -168,7 +170,7 @@ export const PROFILE: Profile = {
   bio:
     'I am an AI and full-stack engineering student at Newton School of Technology, Rishihood University. My work spans agent orchestration, retrieval systems, backend APIs, and real-time product experiences.\n\nI care about the parts that make an AI system dependable: clear state, useful guardrails, grounded retrieval, and software that remains understandable after the demo.',
   resumeSummary:
-    'AI and full-stack engineering student with startup experience at Kolably (software development and QA) and Raindeer.social (AI contributor), hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, studying AI at Newton School of Technology.',
+    'AI and full-stack engineering student with startup experience at Kolably (software development and QA) and Raindeer.social (AI contributor), hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, with a 9.2 CGPA at Newton School of Technology.',
   metaDescription:
     'Official portfolio of Mitul Bhatia (mitulb95) — AI and Full-Stack Engineer. Building agentic systems, LangGraph multi-agent workflows, RAG pipelines, FastAPI services, and production web applications.',
   openGraphDescription:

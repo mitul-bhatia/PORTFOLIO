@@ -17,6 +17,7 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 
 - B.Tech in Artificial Intelligence, Newton School of Technology, Rishihood University
 - 2024 - 2028
+- CGPA: 9.2 / 10.0
 - Currently in Semester 5
 - LeetCode: 1400+
 - Codeforces: 900+

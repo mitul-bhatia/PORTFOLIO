@@ -1,13 +1,13 @@
 import Link from 'next/link';
-import { RESUME_DOCX, RESUME_PDF } from '@/content/lines';
-import { ArrowRight, ArrowUpRight, Download } from '@/components/ui/icons';
+import { RESUME_PDF } from '@/content/lines';
+import { ArrowRight, ArrowUpRight } from '@/components/ui/icons';
 import { Reveal } from '@/components/ui/Reveal';
 
 /** The last stop on every long page. */
 export function ContactBand() {
   return (
     <section
-      className="bg-yellow text-ink"
+      className="contact-band"
       aria-labelledby="contact-band-heading"
       data-pip-mood="arriving"
       data-pip-react="happy"
@@ -31,10 +31,6 @@ export function ContactBand() {
           <a href={RESUME_PDF} target="_blank" rel="noopener noreferrer" className="btn btn-secondary justify-center">
             Resume PDF
             <ArrowUpRight size={16} />
-          </a>
-          <a href={RESUME_DOCX} download className="btn btn-secondary justify-center">
-            DOCX
-            <Download size={16} />
           </a>
         </div>
       </Reveal>

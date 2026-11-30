@@ -192,7 +192,7 @@ export function RouteMap() {
           <MapLine key={project.slug} project={project} geometry={wideGeometry(LANES[index])} index={index} />
         ))}
         <circle cx={HUB.x} cy={HUB.y} r={24} className="map-hub-pulse" />
-        <circle cx={HUB.x} cy={HUB.y} r={24} fill="#fff" stroke="var(--ink)" strokeWidth={8} />
+        <circle cx={HUB.x} cy={HUB.y} r={24} fill="var(--paper)" stroke="var(--ink)" strokeWidth={8} />
         <text x={HUB.x} y={HUB.y + 5} textAnchor="middle" fontSize={14} fontWeight={800} fill="var(--ink)">
           MB
         </text>
@@ -208,7 +208,7 @@ export function RouteMap() {
           <MapLine key={project.slug} project={project} geometry={tallGeometry(index)} index={index} />
         ))}
         <circle cx={27} cy={TALL.hubY} r={22} className="map-hub-pulse" />
-        <circle cx={27} cy={TALL.hubY} r={22} fill="#fff" stroke="var(--ink)" strokeWidth={7} />
+        <circle cx={27} cy={TALL.hubY} r={22} fill="var(--paper)" stroke="var(--ink)" strokeWidth={7} />
         <text x={27} y={TALL.hubY + 5} textAnchor="middle" fontSize={13} fontWeight={800} fill="var(--ink)">
           MB
         </text>

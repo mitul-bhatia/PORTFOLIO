@@ -107,8 +107,8 @@ export const PROFILE: Profile = {
   degree: 'B.Tech in Artificial Intelligence',
   school: 'Newton School of Technology, Rishihood University',
   years: '2024 - 2028',
-  cgpa: '9.65 / 10.0',
-  academicStatus: 'Through Semester 4 · Currently in Semester 5',
+  cgpa: '9.2 / 10.0',
+  academicStatus: 'Currently in Semester 5',
   classXII: {
     school: 'Shri Chetanya TechnoSchool',
     percentage: '80.2%',
@@ -128,25 +128,25 @@ export const PROFILE: Profile = {
   },
   experience: [
     {
-      role: 'Software Developer Intern',
+      role: 'Software Developer & QA Tester',
       organization: 'Kolably',
       tenure: 'Jul 2026 - Sep 2026',
       context: 'Remote · Creator-business collaboration platform',
-      skills: ['FastAPI', 'Node.js', 'REST APIs', 'PostgreSQL', 'Auth'],
+      skills: ['QA', 'User journeys', 'Defect triage'],
       details: [
         'Worked alongside the founding team on a live platform connecting local businesses with nearby content creators.',
-        'Contributed backend APIs, product features, and bug fixes while following the team\'s security and confidentiality practices.',
+        'Functional QA and user-journey checks across campaign-management workflows, with defect reports and feature-request tags to help triage the backlog.',
       ],
     },
     {
-      role: 'AI Agents Lead',
+      role: 'Core AI Contributor',
       organization: 'Raindeer.social',
-      tenure: 'Jun 2026 · 1 month',
+      tenure: 'May 2026 - Jul 2026',
       context: 'Remote · AI-agent social media platform',
       skills: ['CrewAI', 'LangGraph', 'Python', 'Multi-Agent', 'Asyncio'],
       details: [
-        'Led the AI layer of a 10-agent orchestration system built with CrewAI and LangGraph.',
-        'Contributed orchestration and pipeline logic across research, content generation, design, and scheduling.',
+        'Worked on a five-agent pipeline covering onboarding, research, creative briefs, generation and review.',
+        'Built human-reviewed content workflows for two channels (LinkedIn and X), with scheduling and publishing.',
       ],
     },
     {
@@ -162,16 +162,15 @@ export const PROFILE: Profile = {
   ],
   honors: [
     { title: 'Tata Data Visualisation', detail: 'Forage Job Simulation · Jan 2026' },
-    { title: 'Hacktoberfest Contributor', detail: 'Reviewed open-source pull requests' },
     { title: 'Mumbai Hacks', detail: 'Prototype and presentation participant' },
   ],
   heroStamp: "B.Tech AI · Newton School of Technology '28",
   positioning:
-    'I build agentic and full-stack systems with explicit state, measurable behavior, and interfaces people can understand.',
+    'I build AI and backend systems and I care whether they hold up. Below is the work I would show you first.',
   bio:
     'I am an AI and full-stack engineering student at Newton School of Technology, Rishihood University. My work spans agent orchestration, retrieval systems, backend APIs, and real-time product experiences.\n\nI care about the parts that make an AI system dependable: clear state, useful guardrails, grounded retrieval, and software that remains understandable after the demo.',
   resumeSummary:
-    'Backend and AI systems engineer with startup experience at Kolably and Raindeer.social, hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, holding a 9.65 CGPA at Newton School of Technology.',
+    'AI and full-stack engineering student with startup experience at Kolably (software development and QA) and Raindeer.social (AI contributor), hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, with a 9.2 CGPA at Newton School of Technology.',
   metaDescription:
     'Official portfolio of Mitul Bhatia (mitulb95) — AI and Full-Stack Engineer. Building agentic systems, LangGraph multi-agent workflows, RAG pipelines, FastAPI services, and production web applications.',
   openGraphDescription:

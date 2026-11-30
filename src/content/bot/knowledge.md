@@ -17,7 +17,7 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 
 - B.Tech in Artificial Intelligence, Newton School of Technology, Rishihood University
 - 2024 - 2028
-- CGPA: 9.65 / 10.0 through Semester 4
+- CGPA: 9.2 / 10.0
 - Currently in Semester 5
 - LeetCode: 1400+
 - Codeforces: 900+
@@ -26,15 +26,15 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 
 ### Kolably
 
-- Software Developer Intern, Jul 2026 - Sep 2026
-- Backend-focused work on a live creator-business collaboration platform
-- Contributed APIs, features, and bug fixes alongside the founding team
+- Software Developer & QA Tester, Jul 2026 - Sep 2026
+- Functional QA and user-journey validation on a creator-business collaboration platform
+- Defect reports and feature-request tagging to support backlog triage
 
 ### Raindeer.social
 
-- AI Agents Lead, Jun 2026, one-month engagement
-- Worked on the AI layer of a 10-agent orchestration system built with CrewAI and LangGraph
-- Contributed to research, content-generation, design, and scheduling pipeline logic
+- Core AI Contributor, May 2026 - Jul 2026
+- Five-agent pipeline across onboarding, research, creative briefs, generation and review
+- Human-reviewed content workflows for LinkedIn and X, with scheduling and publishing
 
 ### AI Studio
 
@@ -46,10 +46,9 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 
 ### AEGIS
 
-- Seven-agent security pipeline for vulnerability detection, exploitation, patching, and validation
-- FastAPI, LangChain, Semgrep, Docker
-- Guardrail latency under 24ms
-- Prompt-injection recall 99.8%
+- Four-agent remediation pipeline: Finder, Engineer, Reviewer, PR Creator
+- FastAPI, Semgrep, Docker sandbox with no network
+- Six backend test modules covering auth, APIs, webhooks, adversarial inputs, sandbox isolation and end to end
 
 ### Flately
 

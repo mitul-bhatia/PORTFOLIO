@@ -48,9 +48,10 @@ test('text colours hold AA contrast on their grounds', () => {
   }
 
   // Text set on a line colour.
-  for (const name of ['red', 'blue', 'green']) {
+  for (const name of ['blue', 'green']) {
     assert.ok(contrast('#ffffff', pick(block, name)) >= 4.5, `white on ${name}`);
   }
+  assert.ok(contrast(ink, pick(block, 'red')) >= 4.5, 'ink on gold');
   assert.ok(contrast(ink, pick(block, 'yellow')) >= 4.5, 'ink on yellow');
   assert.ok(contrast(pick(block, 'yellow'), ink) >= 4.5, 'yellow on ink');
 

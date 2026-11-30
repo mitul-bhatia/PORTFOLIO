@@ -80,7 +80,7 @@ const modes: Array<[string, Generate]> = [['offline', offline]];
 if (process.env.NOTEBOOK_API_KEY && process.env.NOTEBOOK_EVAL !== 'offline') modes.push(['live', paced]);
 
 const RECORD: Array<{ prompt: string; route?: string; expect?: RegExp }> = [
-  { prompt: 'What is his CGPA?', expect: /9\.65/ },
+  { prompt: 'What is his CGPA?', expect: /9\.2/ },
   { prompt: 'Tell me about AEGIS', expect: /aegis/i },
   { prompt: 'Where has he interned?', expect: /kolably|raindeer/i },
   { prompt: 'What is Flately?', expect: /flately/i },
@@ -204,8 +204,8 @@ describe('pet intents', () => {
   });
 
   test('guard rejects invented numbers and employers', () => {
-    assert.equal(checkRecordAnswer('AEGIS runs at 12ms with 97% recall.').ok, false);
+    assert.equal(checkRecordAnswer('AEGIS runs at 12ms with 97% recall and 9 agents.').ok, false);
     assert.equal(checkRecordAnswer('He interned at Google.').ok, false);
-    assert.equal(checkRecordAnswer('AEGIS: <24ms latency, 99.8% recall, 7 agents. CGPA 9.65.').ok, true);
+    assert.equal(checkRecordAnswer('AEGIS: 4 agents, 6 test modules..').ok, true);
   });
 });

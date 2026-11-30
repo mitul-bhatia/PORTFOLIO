@@ -11,6 +11,8 @@ const PROJECT_LINES: Record<string, ProjectLine> = {
   aegis: { color: 'red', bullet: 'A' },
   flately: { color: 'blue', bullet: 'F' },
   agrovers: { color: 'green', bullet: 'G' },
+  hexarch: { color: 'red', bullet: 'H' },
+  'card-fraud-triage': { color: 'green', bullet: 'T' },
   creditsense: { color: 'yellow', bullet: 'C' },
   'loan-classifier': { color: 'yellow', bullet: 'L' },
   'f1-strategy': { color: 'yellow', bullet: 'R' },
@@ -22,4 +24,3 @@ export function lineFor(slug: string): ProjectLine {
 }
 
 export const RESUME_PDF = '/assets/Mitul_Bhatia_Resume.pdf';
-export const RESUME_DOCX = '/assets/mitul-bhatia-resume.docx';

@@ -23,22 +23,22 @@
 
 :root {
   /* Ground */
-  --paper: #f1f3f4;
-  --paper-soft: #ffffff;
-  --elevated: #e3e6e8;
-  --ink: #14151a;
-  --muted: #54575f;
-  --rule: #c5cacd;
+  --paper: #f6f3ec;
+  --paper-soft: #fbf9f4;
+  --elevated: #ece7db;
+  --ink: #0b1f4b;
+  --muted: #4a5675;
+  --rule: #d2cab8;
 
   /* The four lines. `--*-ink` variants are for text on paper. */
-  --red: #d8002b;
-  --red-ink: #b80025;
-  --blue: #0057b8;
-  --blue-ink: #004a9e;
-  --green: #00843d;
-  --green-ink: #006b32;
-  --yellow: #ffb81c;
-  --yellow-ink: #7a5200;
+  --red: #ad8715;
+  --red-ink: #7d6209;
+  --blue: #1f3f8f;
+  --blue-ink: #17306f;
+  --green: #0f7b5f;
+  --green-ink: #0a5c47;
+  --yellow: #8f9bb8;
+  --yellow-ink: #3d4a6b;
 
   /* Default line for anything not on a project line. */
   --line: var(--ink);
@@ -53,7 +53,7 @@
   --accent-dark: var(--red-ink);
   --border-notebook: var(--rule);
   --plate: var(--ink);
-  --shadow-notebook: 0 1px 0 rgb(20 21 26 / 0.06), 0 18px 40px -22px rgb(20 21 26 / 0.35);
+  --shadow-notebook: 0 1px 0 rgb(11 31 75 / 0.06), 0 18px 40px -22px rgb(11 31 75 / 0.30);
 
   --measure: 66ch;
   --dur-1: 120ms;
@@ -70,7 +70,7 @@
 .line-red {
   --line: var(--red);
   --line-ink: var(--red-ink);
-  --on-line: #ffffff;
+  --on-line: var(--ink);
 }
 .line-blue {
   --line: var(--blue);
@@ -1012,4 +1012,63 @@ html[data-motion='off'] .pet-body {
 }
 .motion-toggle:hover {
   color: var(--ink);
+}
+
+/* Hero band: royal navy ground with paper text, gold and emerald accents. */
+.hero {
+  --paper: #0b1f4b;
+  --paper-soft: #102a63;
+  --ink: #f6f3ec;
+  --muted: #b9c3dc;
+  --rule: rgb(246 243 236 / 0.22);
+  --red: #d4ae2f;
+  --red-ink: #e3c050;
+  --green: #2fb48f;
+  --green-ink: #5fd0a8;
+  --blue: #f6f3ec;
+  --line: #d4ae2f;
+  --line-ink: #e3c050;
+  --on-line: #0b1f4b;
+  --color-paper: #0b1f4b;
+  --color-panel: #102a63;
+  --color-ink: #f6f3ec;
+  --color-muted: #b9c3dc;
+  --color-rule: rgb(246 243 236 / 0.22);
+  --color-red: #d4ae2f;
+  --color-green: #2fb48f;
+  --color-blue: #f6f3ec;
+  --color-line: #d4ae2f;
+  background: #0b1f4b;
+  color: #f6f3ec;
+  border-bottom: 6px solid #c9a227;
+}
+.hero .line-red,
+.hero .line-blue,
+.hero .line-green {
+  --on-line: #0b1f4b;
+}
+
+/* Closing band: emerald ground, paper text, gold rule on top. */
+.contact-band {
+  --paper: #0f7b5f;
+  --paper-soft: #138a6b;
+  --ink: #f6f3ec;
+  --muted: #d6efe6;
+  --rule: rgb(246 243 236 / 0.3);
+  --color-paper: #0f7b5f;
+  --color-ink: #f6f3ec;
+  --color-muted: #d6efe6;
+  --color-rule: rgb(246 243 236 / 0.3);
+  background: #0f7b5f;
+  color: #f6f3ec;
+  border-top: 6px solid #c9a227;
+}
+
+/* Hero: faint drafting grid behind the route map. */
+.hero {
+  background-image:
+    linear-gradient(rgb(246 243 236 / 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(246 243 236 / 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: -1px -1px;
 }

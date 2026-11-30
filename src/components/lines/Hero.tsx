@@ -9,7 +9,7 @@ export function Hero() {
   const latest = PROFILE.experience[0];
 
   return (
-    <section data-tour="hero" data-pip-mood="ambient" className="hero border-b-2 border-ink">
+    <section data-tour="hero" data-pip-mood="ambient" className="hero">
       <div className="wrap grid gap-12 pb-12 pt-12 lg:grid-cols-12 lg:items-center lg:gap-6 lg:pb-14 lg:pt-16">
         <div className="lg:col-span-5">
           <h1 className="t-display">

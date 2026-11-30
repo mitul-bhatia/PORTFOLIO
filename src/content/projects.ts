@@ -116,17 +116,6 @@ export const PROJECTS: Project[] = [
     githubUrl: 'https://github.com/mitul-bhatia/HEXARCH',
   },
   {
-    slug: 'readyroom',
-    title: 'Readyroom',
-    tag: 'Interview practice with a coach that listens',
-    isFlagship: false,
-    problem:
-      'Paste a job description and a resume, answer six questions out loud, and get scored feedback and a ranked study plan. Each question depends on how you answered the last one.',
-    stack: ['TypeScript', 'Groq', 'Web Speech'],
-    githubUrl: 'https://github.com/mitul-bhatia/readyroom-interview-accelerator',
-    liveUrl: 'https://vibes-tawny.vercel.app',
-  },
-  {
     slug: 'card-fraud-triage',
     title: 'Card Fraud Triage',
     tag: 'Ranking odd transactions for a human to check',
@@ -136,16 +125,6 @@ export const PROJECTS: Project[] = [
     stack: ['Python', 'scikit-learn', 'PyTorch', 'Jupyter'],
     githubUrl: 'https://github.com/mitul-bhatia/t011-card-fraud-phase1',
     liveUrl: 'https://mitul-bhatia.github.io/t011-card-fraud-phase1/',
-  },
-  {
-    slug: 'nyc-taxi-mlops',
-    title: 'NYC Taxi MLOps',
-    tag: 'A trip-time model taken to production shape',
-    isFlagship: false,
-    problem:
-      'A two-day lab: build the data, model and deploy pipelines for a trip-duration predictor, then operate it. The repo holds my decision records and a restore runbook.',
-    stack: ['Python', 'Terraform', 'Docker', 'GitHub Actions'],
-    githubUrl: 'https://github.com/mitul-bhatia/nyc-taxi-mlops-lab',
   },
   {
     slug: 'creditsense',

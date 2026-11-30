@@ -1013,3 +1013,37 @@ html[data-motion='off'] .pet-body {
 .motion-toggle:hover {
   color: var(--ink);
 }
+
+/* Hero band: royal navy ground with paper text, gold and emerald accents. */
+.hero {
+  --paper: #0b1f4b;
+  --paper-soft: #102a63;
+  --ink: #f6f3ec;
+  --muted: #b9c3dc;
+  --rule: rgb(246 243 236 / 0.22);
+  --red: #d4ae2f;
+  --red-ink: #e3c050;
+  --green: #2fb48f;
+  --green-ink: #5fd0a8;
+  --blue: #f6f3ec;
+  --line: #d4ae2f;
+  --line-ink: #e3c050;
+  --on-line: #0b1f4b;
+  --color-paper: #0b1f4b;
+  --color-panel: #102a63;
+  --color-ink: #f6f3ec;
+  --color-muted: #b9c3dc;
+  --color-rule: rgb(246 243 236 / 0.22);
+  --color-red: #d4ae2f;
+  --color-green: #2fb48f;
+  --color-blue: #f6f3ec;
+  --color-line: #d4ae2f;
+  background: #0b1f4b;
+  color: #f6f3ec;
+  border-bottom: 6px solid #c9a227;
+}
+.hero .line-red,
+.hero .line-blue,
+.hero .line-green {
+  --on-line: #0b1f4b;
+}

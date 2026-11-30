@@ -1047,3 +1047,28 @@ html[data-motion='off'] .pet-body {
 .hero .line-green {
   --on-line: #0b1f4b;
 }
+
+/* Closing band: emerald ground, paper text, gold rule on top. */
+.contact-band {
+  --paper: #0f7b5f;
+  --paper-soft: #138a6b;
+  --ink: #f6f3ec;
+  --muted: #d6efe6;
+  --rule: rgb(246 243 236 / 0.3);
+  --color-paper: #0f7b5f;
+  --color-ink: #f6f3ec;
+  --color-muted: #d6efe6;
+  --color-rule: rgb(246 243 236 / 0.3);
+  background: #0f7b5f;
+  color: #f6f3ec;
+  border-top: 6px solid #c9a227;
+}
+
+/* Hero: faint drafting grid behind the route map. */
+.hero {
+  background-image:
+    linear-gradient(rgb(246 243 236 / 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(246 243 236 / 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: -1px -1px;
+}

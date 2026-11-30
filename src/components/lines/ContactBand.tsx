@@ -7,7 +7,7 @@ import { Reveal } from '@/components/ui/Reveal';
 export function ContactBand() {
   return (
     <section
-      className="bg-yellow text-ink"
+      className="contact-band"
       aria-labelledby="contact-band-heading"
       data-pip-mood="arriving"
       data-pip-react="happy"

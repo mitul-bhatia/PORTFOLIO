@@ -3,8 +3,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ExperienceBoard } from '@/components/lines/ExperienceBoard';
 import { ContactBand } from '@/components/lines/ContactBand';
-import { ArrowRight, ArrowUpRight, Download } from '@/components/ui/icons';
-import { RESUME_DOCX, RESUME_PDF } from '@/content/lines';
+import { ArrowRight, ArrowUpRight } from '@/components/ui/icons';
+import { RESUME_PDF } from '@/content/lines';
 import { PROFILE } from '@/content/profile';
 import { pageMetadata } from '@/lib/site';
 
@@ -48,10 +48,6 @@ export default function AboutPage() {
               <a href={RESUME_PDF} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
                 Open resume PDF
                 <ArrowUpRight size={16} />
-              </a>
-              <a href={RESUME_DOCX} download className="btn btn-secondary">
-                Download DOCX
-                <Download size={16} />
               </a>
               <Link href="/contact" className="btn btn-secondary">
                 Contact me

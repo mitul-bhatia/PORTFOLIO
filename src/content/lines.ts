@@ -24,4 +24,3 @@ export function lineFor(slug: string): ProjectLine {
 }
 
 export const RESUME_PDF = '/assets/Mitul_Bhatia_Resume.pdf';
-export const RESUME_DOCX = '/assets/mitul-bhatia-resume.docx';

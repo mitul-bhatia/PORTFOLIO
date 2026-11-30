@@ -1,6 +1,6 @@
 import { PROFILE } from '@/content/profile';
-import { RESUME_DOCX, RESUME_PDF } from '@/content/lines';
-import { ArrowUpRight, Download } from '@/components/ui/icons';
+import { RESUME_PDF } from '@/content/lines';
+import { ArrowUpRight } from '@/components/ui/icons';
 
 const PROFILES = [
   { label: 'GitHub', detail: '@mitul-bhatia', href: PROFILE.github },
@@ -41,10 +41,6 @@ export function ContactBlock() {
             <a href={RESUME_PDF} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
               Open PDF
               <ArrowUpRight size={16} />
-            </a>
-            <a href={RESUME_DOCX} download className="btn btn-secondary">
-              Download DOCX
-              <Download size={16} />
             </a>
           </div>
         </section>

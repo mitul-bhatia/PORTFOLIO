@@ -3,6 +3,7 @@ import { PageHeader } from '@/components/shell/PageHeader';
 import { WorkRouteTransition } from '@/components/shell/WorkRouteTransition';
 import { WorkIndex } from '@/components/lines/WorkIndex';
 import { ExperienceBoard } from '@/components/lines/ExperienceBoard';
+import { ProjectShelf } from '@/components/fx/ProjectShelf';
 import { ContactBand } from '@/components/lines/ContactBand';
 import { pageMetadata } from '@/lib/site';
 
@@ -36,6 +37,7 @@ export default function WorkPage() {
         lead="Three lead case studies, then the smaller builds: a CPU memory comparison in Verilog, a fraud ranking model and more. Each one keeps the problem and the result together."
       />
       <WorkIndex />
+      <ProjectShelf />
       <ExperienceBoard />
       <ContactBand />
     </WorkRouteTransition>

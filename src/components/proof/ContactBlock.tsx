@@ -1,6 +1,7 @@
 import { PROFILE } from '@/content/profile';
 import { RESUME_PDF } from '@/content/lines';
 import { ArrowUpRight } from '@/components/ui/icons';
+import { GlassShatter } from '@/components/fx/GlassShatter';
 
 const PROFILES = [
   { label: 'GitHub', detail: '@mitul-bhatia', href: PROFILE.github },
@@ -19,6 +20,7 @@ export function ContactBlock() {
           <p className="mt-4 max-w-[46ch] text-muted">
             The best way to reach me about internships, engineering roles, projects, or technical collaboration.
           </p>
+          <GlassShatter>
           <a
             href={`mailto:${PROFILE.email}`}
             className="mt-6 block break-all text-[clamp(1.05rem,2.1vw,1.4rem)] font-bold underline decoration-red decoration-[3px] underline-offset-[6px] hover:text-[var(--red-ink)]"
@@ -29,6 +31,7 @@ export function ContactBlock() {
             Write an email
             <ArrowUpRight size={16} />
           </a>
+          </GlassShatter>
         </section>
 
         <section className="line-blue border-t-[10px] border-[var(--line)] pt-6">

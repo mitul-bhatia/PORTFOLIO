@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { RESUME_PDF } from '@/content/lines';
 import { ArrowUpRight, Close, Menu } from '@/components/ui/icons';
+import { LightsToggle } from '@/components/fx/Lights';
 import { MotionToggle } from '@/components/ui/MotionToggle';
 
 const NAV_LINKS = [
@@ -72,7 +73,8 @@ export function Masthead() {
               );
             })}
           </nav>
-          <MotionToggle className="ml-1" />
+          <LightsToggle className="ml-1" />
+          <MotionToggle />
           <a href={RESUME_PDF} target="_blank" rel="noopener noreferrer" className="btn btn-primary ml-2 !min-h-10 !px-4">
             Resume
             <ArrowUpRight size={16} />
@@ -128,6 +130,7 @@ export function Masthead() {
               <ArrowUpRight size={16} />
             </a>
             <MotionToggle withLabel className="my-3 justify-self-start" />
+            <LightsToggle className="justify-self-start" />
           </div>
         </nav>
       )}

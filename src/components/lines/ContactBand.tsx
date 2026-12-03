@@ -2,17 +2,19 @@ import Link from 'next/link';
 import { RESUME_PDF } from '@/content/lines';
 import { ArrowRight, ArrowUpRight } from '@/components/ui/icons';
 import { Reveal } from '@/components/ui/Reveal';
+import { PourCover } from '@/components/fx/PourCover';
 
 /** The last stop on every long page. */
 export function ContactBand() {
   return (
     <section
-      className="contact-band"
+      className="contact-band fx-pour-host"
       aria-labelledby="contact-band-heading"
       data-pip-mood="arriving"
       data-pip-react="happy"
       data-pip-say="This is the part where you email him. Go on."
     >
+      <PourCover />
       <Reveal kind="stagger" className="wrap section grid gap-10">
         <div>
           <h2 id="contact-band-heading" className="t-h1 max-w-[30ch]">

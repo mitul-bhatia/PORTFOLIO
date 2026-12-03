@@ -4,6 +4,7 @@ import './globals.css';
 import { PaperRoot } from '@/components/shell/PaperRoot';
 import { Masthead } from '@/components/shell/Masthead';
 import { FooterFolio } from '@/components/shell/FooterFolio';
+import { Flashlight } from '@/components/fx/Lights';
 import { PetDock } from '@/components/pet/PetDock';
 import { PipSense } from '@/components/pet/PipSense';
 import { PROFILE } from '@/content/profile';
@@ -221,6 +222,7 @@ export default function RootLayout({
           </main>
           <FooterFolio />
           <PetDock />
+          <Flashlight />
           <PipSense />
         </PaperRoot>
 

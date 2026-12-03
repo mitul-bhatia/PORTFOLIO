@@ -5,6 +5,8 @@ import { ExperienceBoard } from '@/components/lines/ExperienceBoard';
 import { Capabilities } from '@/components/lines/Capabilities';
 import { BranchList } from '@/components/lines/BranchList';
 import { ContactBand } from '@/components/lines/ContactBand';
+import { Horizon } from '@/components/fx/Horizon';
+import { PhotoTrail } from '@/components/fx/PhotoTrail';
 import { ReadingStrip } from '@/components/proof/ReadingStrip';
 import { ArrowRight } from '@/components/ui/icons';
 import { FLAGSHIP_PROJECTS, SECONDARY_PROJECTS } from '@/content/projects';
@@ -71,11 +73,15 @@ export default async function HomePage() {
           </Link>
         </div>
         <div className="mt-10">
-          <BranchList projects={SECONDARY_PROJECTS} />
+          <PhotoTrail images={SECONDARY_PROJECTS.map((p) => p.image).filter((i): i is string => Boolean(i))}>
+            <BranchList projects={SECONDARY_PROJECTS} />
+          </PhotoTrail>
         </div>
       </section>
 
       <ReadingStrip items={reading} />
+
+      <Horizon />
 
       <ContactBand />
     </>

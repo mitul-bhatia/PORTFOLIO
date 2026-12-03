@@ -4,22 +4,34 @@ import { PROFILE } from '@/content/profile';
 import { RESUME_PDF } from '@/content/lines';
 import { ArrowRight, ArrowUpRight } from '@/components/ui/icons';
 import { RouteMap } from './RouteMap';
+import { FollowHeading } from '@/components/fx/FollowHeading';
+import { Silk } from '@/components/fx/Silk';
 
 export function Hero() {
   const latest = PROFILE.experience[0];
 
   return (
-    <section data-tour="hero" data-pip-mood="ambient" className="hero">
+    <section data-tour="hero" data-pip-mood="ambient" className="hero fx-hero">
+      <Silk />
+      <span className="fx-orb fx-orb-a" aria-hidden="true" />
+      <span className="fx-orb fx-orb-b" aria-hidden="true" />
+      <svg width="0" height="0" className="absolute" aria-hidden="true" focusable="false">
+        <filter id="liquid-glass" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="4" result="noise" />
+          <feGaussianBlur in="noise" stdDeviation="2" result="soft" />
+          <feDisplacementMap in="SourceGraphic" in2="soft" scale="26" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </svg>
       <div className="wrap grid gap-12 pb-12 pt-12 lg:grid-cols-12 lg:items-center lg:gap-6 lg:pb-14 lg:pt-16">
         <div className="lg:col-span-5">
-          <h1 className="t-display">
+          <FollowHeading>
             <span className="hero-word">
               <span>Mitul</span>
             </span>
             <span className="hero-word">
               <span>Bhatia</span>
             </span>
-          </h1>
+          </FollowHeading>
           <p className="hero-in t-h3 mt-7 text-[var(--red-ink)]">{PROFILE.primaryTitle}</p>
           <p className="hero-in t-lead mt-4 max-w-[34ch] text-ink">{PROFILE.positioning}</p>
           <div className="hero-in mt-9 flex flex-wrap gap-3">
@@ -40,7 +52,7 @@ export function Hero() {
       </div>
 
       <div className="wrap">
-        <dl className="hero-board grid border-t-2 border-ink sm:grid-cols-2 lg:grid-cols-[1.15fr_1fr_1.2fr_1fr]">
+        <dl className="hero-board fx-glass grid border-t-2 border-ink sm:grid-cols-2 lg:grid-cols-[1.15fr_1fr_1.2fr_1fr]">
           <div className="flex items-center gap-4 border-b border-rule py-5 sm:border-r sm:pr-6 lg:border-b-0">
             <Image
               src="/assets/profile.jpg"

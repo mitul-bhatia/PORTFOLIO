@@ -5,7 +5,7 @@ import { ExperienceBoard } from '@/components/lines/ExperienceBoard';
 import { Capabilities } from '@/components/lines/Capabilities';
 import { BranchList } from '@/components/lines/BranchList';
 import { ContactBand } from '@/components/lines/ContactBand';
-import { Horizon } from '@/components/fx/Horizon';
+import { NightTheme } from '@/components/fx/NightTheme';
 import { PhotoTrail } from '@/components/fx/PhotoTrail';
 import { ReadingStrip } from '@/components/proof/ReadingStrip';
 import { ArrowRight } from '@/components/ui/icons';
@@ -20,6 +20,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <NightTheme />
       <Hero />
 
       <section
@@ -80,8 +81,6 @@ export default async function HomePage() {
       </section>
 
       <ReadingStrip items={reading} />
-
-      <Horizon />
 
       <ContactBand />
     </>

@@ -32,7 +32,7 @@ export function Masthead() {
 
   return (
     <header
-      className="sticky top-0 z-40 border-b-2 border-ink bg-paper"
+      className="site-header sticky top-0 z-40"
       style={{ viewTransitionName: 'site-header' } as React.CSSProperties}
     >
       <div className="wrap flex h-16 items-center justify-between gap-6">

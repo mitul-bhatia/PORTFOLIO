@@ -4,7 +4,7 @@ import { CountUp } from '@/components/ui/CountUp';
 /** Documented results, set as a ruled row rather than tiles. */
 export function MetricRow({ metrics, className = '' }: { metrics: MetricItem[]; className?: string }) {
   return (
-    <dl className={`grid grid-cols-1 border-y-2 border-ink min-[22.5rem]:grid-cols-3 ${className}`}>
+    <dl className={`metric-row grid grid-cols-1 border-y-2 border-ink min-[22.5rem]:grid-cols-3 ${className}`}>
       {metrics.map((metric, index) => (
         <div key={metric.label} className={`flex min-w-0 flex-col-reverse justify-end py-4 ${
             index > 0

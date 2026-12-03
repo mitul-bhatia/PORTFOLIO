@@ -10,7 +10,7 @@ export function ExperienceBoard({ headingLevel = 'h2' }: { headingLevel?: 'h2' |
       data-tour="experience"
       data-pip-mood="charting"
       data-pip-say="Two startups and a GPU fellowship. I checked the dates."
-      className="bg-ink text-paper" aria-labelledby="experience-heading">
+      className="exp-board bg-ink text-paper" aria-labelledby="experience-heading">
       <div className="wrap section">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <Heading id="experience-heading" className="t-h2">

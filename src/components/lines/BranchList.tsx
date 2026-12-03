@@ -9,7 +9,7 @@ import { Reveal } from '@/components/ui/Reveal';
 export function BranchList({ projects }: { projects: Project[] }) {
   if (projects.length === 0) return null;
   return (
-    <Reveal as="ul" kind="stagger" className="border-t-2 border-ink">
+    <Reveal as="ul" kind="stagger" className="glass branch-list border-t-2 border-ink">
       {projects.map((project) => (
         <li key={project.slug} className={`line-${lineFor(project.slug).color} border-b border-rule`}>
           <Link

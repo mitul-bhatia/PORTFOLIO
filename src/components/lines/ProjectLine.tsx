@@ -57,7 +57,7 @@ export function ProjectLine({ project, flip = false }: { project: Project; flip?
             href={`/work/${project.slug}`}
             tabIndex={-1}
             aria-hidden="true"
-            className="group relative block overflow-hidden rounded-md border-2 border-ink bg-ink"
+            className="shot-frame group relative block overflow-hidden rounded-md border-2 border-ink bg-ink"
           >
             <Image
               src={project.image}
@@ -74,7 +74,7 @@ export function ProjectLine({ project, flip = false }: { project: Project; flip?
       </div>
 
       {project.nodes && project.nodes.length > 1 ? (
-        <div className="mt-12">
+        <div className="glass run-panel mt-12">
           <LineRun nodes={project.nodes} title={project.title} />
         </div>
       ) : null}

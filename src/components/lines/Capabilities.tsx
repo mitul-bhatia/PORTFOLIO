@@ -32,7 +32,7 @@ export function Capabilities() {
           const project = slug ? getProjectBySlug(slug) : undefined;
           const color = slug ? lineFor(slug).color : 'yellow';
           return (
-            <div key={pillar.id} className={`line-${color} border-t-[10px] border-[var(--line)] pt-6`}>
+            <div key={pillar.id} className={`glass cap-card line-${color} border-t-[10px] border-[var(--line)] pt-6`}>
               <h3 className="t-h3">{pillar.title}</h3>
               <p className="t-sign mt-1 text-[var(--line-ink)]">{pillar.subtitle}</p>
               <p className="mt-4 text-muted text-pretty">{pillar.proof}</p>

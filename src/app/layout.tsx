@@ -203,7 +203,7 @@ export default function RootLayout({
     >
       <body className="flex min-h-full flex-col bg-paper font-sans text-ink">
         {/* Reveal states only hide content once script is known to run. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js');try{if(localStorage.getItem('motion')==='off')document.documentElement.dataset.motion='off'}catch(e){}" }} />
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js');if(location.pathname==='/')document.documentElement.classList.add('night');try{if(localStorage.getItem('motion')==='off')document.documentElement.dataset.motion='off'}catch(e){}" }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: serializeJsonLd(portfolioJsonLd) }}

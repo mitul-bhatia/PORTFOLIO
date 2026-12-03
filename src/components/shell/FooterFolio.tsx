@@ -19,7 +19,7 @@ export function FooterFolio() {
   ];
 
   return (
-    <footer className="mt-auto bg-ink text-paper">
+    <footer className="site-footer mt-auto bg-ink text-paper">
       <div className="four-lines" aria-hidden="true" />
       <div className="wrap grid gap-10 py-12 md:grid-cols-[1fr_auto] md:items-end">
         <div>

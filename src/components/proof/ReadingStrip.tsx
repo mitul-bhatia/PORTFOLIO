@@ -28,7 +28,7 @@ export function ReadingStrip({ items }: { items: NewsItem[] }) {
           <ArrowRight size={16} />
         </Link>
       </div>
-      <ul className="mt-10 grid border-t-2 border-ink md:grid-cols-3">
+      <ul className="glass reading-list mt-10 grid border-t-2 border-ink md:grid-cols-3">
         {items.map((item, index) => (
           <li
             key={item.id}

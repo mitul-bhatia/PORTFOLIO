@@ -91,8 +91,8 @@ function FlatelySyncToggle() {
         }
       : {
           headline: 'Redis Pub/Sub fan-out',
-          body: 'Horizontal WebSocket workers subscribe to the same channels; chat + match events stay <45ms across instances.',
-          metric: '<45ms',
+          body: 'Horizontal WebSocket workers subscribe to the same channels; chat and match events reach clients on any instance.',
+          metric: 'Pub/Sub',
         };
 
   return (
@@ -134,7 +134,7 @@ function AgroversEvidenceStack() {
     { id: 'telemetry', label: 'Raw telemetry', note: 'Soil moisture, NPK, and season inputs — often incomplete in the field.' },
     { id: 'embed', label: 'Embedding pass', note: 'Encoder normalizes sparse readings before vector lookup.' },
     { id: 'retrieve', label: 'FAISS retrieval', note: 'Nearest agronomy chunks pulled for the LangChain loop.' },
-    { id: 'validate', label: 'Multi-stage validation', note: 'Conflicting evidence trimmed; +35% reliability vs single-shot prompts.' },
+    { id: 'validate', label: 'Multi-stage validation', note: 'Conflicting evidence trimmed; checked before the answer is returned.' },
   ];
   const reduced = usePrefersReducedMotion();
   const [revealed, setRevealed] = useState(1);

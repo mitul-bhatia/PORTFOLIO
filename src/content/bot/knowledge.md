@@ -54,14 +54,13 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 
 - Real-time housing and roommate matching product
 - React 19, Redux Toolkit, Express 5, Redis Pub/Sub, WebSockets
-- Sync latency under 45ms
-- Match precision 94.2%
+- Redis Pub/Sub keeps chat and match updates in sync across WebSocket workers
 
 ### Agrovers
 
 - Soil and crop intelligence assistant for low-connectivity, low-literacy users
 - FastAPI, LangChain, FAISS-based RAG, multi-stage validation
-- Recommendation reliability improved by 35%
+- Answers are grounded in retrieved agronomy sources
 
 ## Skills
 

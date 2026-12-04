@@ -26,7 +26,7 @@ export const PILLARS: Pillar[] = [
     number: '02',
     title: 'Retrieval & Data',
     subtitle: 'Grounded Recommendations',
-    proof: 'Agrovers uses FAISS-based RAG and multi-stage validation to improve recommendation reliability by 35%.',
+    proof: 'Agrovers uses FAISS-based RAG and multi-stage validation to ground and check its recommendations.',
     capabilities: [
       'FAISS and ChromaDB retrieval',
       'LightRAG and GraphRAG workflows',

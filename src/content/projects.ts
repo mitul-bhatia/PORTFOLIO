@@ -62,8 +62,8 @@ export const PROJECTS: Project[] = [
       'A real-time housing and roommate matching product with multi-factor preference scoring, concurrent chat, and low-latency state delivery.',
     stack: ['React 19', 'Redux Toolkit', 'Express 5', 'MongoDB Atlas', 'Socket.IO', 'Redis', 'Node.js'],
     metrics: [
-      { label: 'Socket sync', value: '<45ms' },
-      { label: 'Match precision', value: '94.2%' },
+      { label: 'Sync layer', value: 'Redis Pub/Sub' },
+      { label: 'Matching', value: 'Multi-factor' },
       { label: 'State transport', value: 'WebSocket' },
     ],
     reflection:
@@ -88,7 +88,7 @@ export const PROJECTS: Project[] = [
       'An AI assistant that turns raw soil inputs into crop and fertilizer recommendations for low-connectivity, low-literacy users.',
     stack: ['FastAPI', 'LangChain', 'FAISS RAG', 'Python', 'React'],
     metrics: [
-      { label: 'Recommendation reliability', value: '+35%' },
+      { label: 'Answers', value: 'Grounded' },
       { label: 'Retrieval', value: 'FAISS RAG' },
       { label: 'Validation', value: 'Multi-stage' },
     ],

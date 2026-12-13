@@ -74,7 +74,7 @@ Engineered Editorial paper system (tokens in 04). Voice: first-person engineer, 
 
 ## Evidence the product must carry
 
-Everything in `02-SOURCE-OF-TRUTH.md`. Especially flagship metrics, pipeline nodes, CGPA 9.80, AI Studio, CP ratings, live + GitHub links.
+Everything in `02-SOURCE-OF-TRUTH.md`. Especially flagship metrics, pipeline nodes, CGPA 9.2, AI Studio, CP ratings, live + GitHub links.
 
 ## Accessibility
 

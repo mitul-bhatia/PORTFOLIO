@@ -30,7 +30,7 @@ Production on `mitulbhatia.dev`: SEO, a11y, performance, factual freeze.
 
 ## Launch checklist
 
-- [ ] CGPA 9.80 sitewide (grep `9.5` must be empty)
+- [ ] CGPA 9.2 sitewide (grep for `9.5` and `9.80` must be empty)
 - [ ] All GitHub/live URLs from file 02
 - [ ] Resume PDF opens
 - [ ] Bot eval set

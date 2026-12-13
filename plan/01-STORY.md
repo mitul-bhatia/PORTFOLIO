@@ -49,7 +49,7 @@ The visitor should be able to verify:
 
 The visitor should leave knowing:
 
-- Methodology (four points) and academic / CP signal (9.80, 1400+ LC, 900+ CF, AI Studio GPU)
+- Methodology (four points) and academic / CP signal (9.2, 1400+ LC, 900+ CF, AI Studio GPU)
 - How to hire or write: email, resume, GitHub, LinkedIn
 - That they can **ask the site** grounded questions and be walked to the right page
 
@@ -60,7 +60,7 @@ The bubbly bot is Act III made available from every page as a persistent module.
 ## Tone of voice
 
 - Engineering-notebook, first person, no startup poetry.
-- Metrics are exact (`<24ms`, `99.8%`). Never “blazing fast.”
+- Metrics are exact and measured (`4 agents`, `15 tests`, `484 chunks`). Never “blazing fast”, and never a number without a measurement behind it.
 - Pillars keep their proof points from `mydata.md` verbatim.
 - The bot speaks like a concise lab assistant, not a mascot with a name that tries to be cute in copy. Visual: bubbly. Voice: precise.
 

@@ -5,7 +5,7 @@ import { useEffect, useRef } from 'react';
 const DURATION_MS = 1100;
 
 /**
- * Counts a figure such as "<24ms" or "99.8%" up from zero when it scrolls into view.
+ * Counts a figure such as "15" or "484" up from zero when it scrolls into view.
  * The server renders the final value; the count is written straight to the node.
  */
 export function CountUp({ value }: { value: string }) {

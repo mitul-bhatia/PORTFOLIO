@@ -43,7 +43,7 @@ Source inputs (do not treat as build prompts by themselves):
 
 Confirmed with Mitul before writing this corpus:
 
-1. **CGPA is 9.80 / 10.0** everywhere. Never show 9.5.
+1. **CGPA is 9.2 / 10.0** everywhere. Never show 9.5 or 9.80.
 2. **Visual world is Option A+.** Keep parchment, ink, burnt sienna, 0px corners, no gradients / glass / neon. Allow **modular page shells** and **one richer motion layer per surface**.
 3. **AI bot is public, grounded, and navigational.** It answers only from the site knowledge pack and can send visitors to the right route/section. It does not invent credentials or metrics.
 

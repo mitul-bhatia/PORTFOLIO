@@ -17,7 +17,7 @@ Found across your own uploaded docs — pick an answer for each before pasting S
 
 | Conflict | Source A | Source B |
 |---|---|---|
-| CGPA | Resume: **9.80/10.0** | About-section bio copy: **9.5/10.0** |
+| CGPA | Resume: **9.2/10.0** | About-section bio copy: **9.2/10.0** |
 | React version | `CLAUDE.md`: React **18** | `MASTER_PORTFOLIO_BLUEPRINT.md`: React **19** |
 | Hero implementation | `ARCHITECTURE_CONTEXT.md`: 2D DOM `.parallax-bg/-mid/-fg` layers, calls React Three Fiber "vestigial/unused," no `Scene.tsx` in its component map | `CLAUDE.md` + `PROGRESS.md` Phase 5 ("Massive Pivot: Fully 3D WebGL Story via React Three Fiber"): a live `canvas/Scene.tsx` with a `MovingCamera` |
 
@@ -27,7 +27,7 @@ That last one matters most — these two docs describe two different codebases. 
 
 | Tool | What it actually is (verified) | Assigned role here |
 |---|---|---|
-| **Motion Primitives** (`motion-primitives.com`, by Julien Thibeaut / `ibelick`) | Open-source, MIT, 34 copy-paste components — Text Effect, Border Trail, Spotlight, Magnetic, Sliding Number, Scroll Progress, Morphing Dialog, Cursor, Dock, Glow Effect, etc. — built on Motion + Tailwind. Mirrored on 21st.dev. | **Primary interaction-pattern source.** Copy the *logic*, not the look — its default is rounded/soft, yours is 0px/hard. Best fits: `Sliding Number` for your metrics (`<24ms`, `99.8%`, `94.2%`...), `Magnetic` to extend your existing `CustomCursor.tsx`, `Text Effect`/`Spinning Text` for hero kinetic type, `Scroll Progress` to replace the current bar. |
+| **Motion Primitives** (`motion-primitives.com`, by Julien Thibeaut / `ibelick`) | Open-source, MIT, 34 copy-paste components — Text Effect, Border Trail, Spotlight, Magnetic, Sliding Number, Scroll Progress, Morphing Dialog, Cursor, Dock, Glow Effect, etc. — built on Motion + Tailwind. Mirrored on 21st.dev. | **Primary interaction-pattern source.** Copy the *logic*, not the look — its default is rounded/soft, yours is 0px/hard. Best fits: `Sliding Number` for your metrics (`4 agents`, `15 tests`, `484 chunks`), `Magnetic` to extend your existing `CustomCursor.tsx`, `Text Effect`/`Spinning Text` for hero kinetic type, `Scroll Progress` to replace the current bar. |
 | **Motion.dev** (Framer Motion, now independent + framework-agnostic) | The same library your stack already runs as `framer-motion`. 2026 releases added `oklch`/`color-mix` support and hardware-accelerated `useScroll`. | **Version bump, not a new dependency.** Rename `framer-motion` → `motion` in package.json; `src/lib/motion.ts` keeps working as-is. |
 | **Anime.js v4** | Full rewrite (2025), MIT, ~36KB gzipped. Native SVG path morphing / line-drawing, spring physics, its own timeline + stagger API. No ScrollTrigger equivalent. | **One specific job: your `ArchitectureSchematic.tsx` pipeline diagrams.** Anime.js draws SVG lines natively — no GSAP DrawSVG plugin needed — so the AEGIS/Flately/Agrovers node-and-arrow diagrams can "draw themselves in" on scroll-into-view. Do **not** use it for page-level scroll sync — your own `CLAUDE.md` already bans mixing scroll libraries with GSAP+Lenis, and that rule is correct. |
 | **Watermelon UI** | Free/open-source React+Tailwind+Radix registry: 600+ components, 100+ animation snippets, full page/dashboard templates, copy-paste. | **Scaffolding accelerant only.** Default look is soft/colorful/rounded — the opposite of your system. Pull structural boilerplate (e.g. a contact-form layout skeleton, a dashboard-style grid for the skills tree), strip all default styling, re-skin with your tokens. |
@@ -48,7 +48,7 @@ Given the brief is about the *template feeling*, not the palette, Section 8 belo
 ## 5. The three moves that make v2 not-templated
 
 1. **Schematic diagrams that actually draw themselves** — Anime.js line-draw on `ArchitectureSchematic.tsx`, triggered on scroll-into-view. No other AI-student portfolio pipeline diagram does this; most are static PNGs.
-2. **Metrics that count up, keyed to real scroll position** — Motion Primitives' `Sliding Number` pattern applied to your actual figures (`<24ms`, `99.8%`, `94.2%`, `+35%`) instead of appearing as static text.
+2. **Metrics that count up, keyed to real scroll position** — Motion Primitives' `Sliding Number` pattern applied to your actual figures (`4 agents`, `15 tests`, `484 chunks`) instead of appearing as static text.
 3. **One Haikei-generated, on-brand texture layer** replacing the generic CSS noise filter — subtle enough that it reads as "considered paper stock," not "AI-generated background."
 
 Everything else (fonts, palette, section order, copy) stays as your locked system — the goal is surgical, not a rebuild from zero.
@@ -66,7 +66,7 @@ Everything else (fonts, palette, section order, copy) stays as your locked syste
 
 ## 7. Before you run this
 
-- [ ] Pick CGPA figure (9.80 vs 9.5)
+- [x] CGPA figure settled: 9.2 / 10.0, the resume baseline
 - [ ] Confirm React 18 vs 19 in `package.json`
 - [ ] Confirm whether `canvas/Scene.tsx` (WebGL) is actually live in the current repo
 - [ ] Pick Design System Option A or B (§4)
@@ -89,7 +89,7 @@ Name: Mitul Bhatia · AI/CS undergrad, B.Tech Artificial Intelligence, Newton
 School of Technology, Rishihood University, Class of 2028 (Sem 5).
 Location: Sonipat, Haryana, India. Email: mitul.bhatia2024@nst.rishihood.edu.in
 GitHub: github.com/mitul-bhatia · LeetCode 1400+ · Codeforces 900+
-CGPA: [RESOLVE — 9.80 per resume vs 9.5 per bio copy, use the one confirmed in §2]
+CGPA: 9.2 / 10.0 (see §2)
 AI Studio cohort member (2025–present) — dedicated GPU cluster access.
 
 Three content pillars (keep proof points verbatim, they're what differentiates
@@ -102,13 +102,14 @@ this from generic "full-stack" copy):
 
 Flagship projects (keep exact metrics — these are real, not placeholders):
 - AEGIS — multi-agent AI security/guardrail engine. FastAPI, LangChain,
-  Semgrep, React, Docker. Guardrail latency <24ms, injection recall 99.8%,
-  zero-human intervention 100%. github.com/mitul-bhatia/Aegis
+  Semgrep, React, Docker. 4 agents, 6 backend test modules (15 tests), every
+  patch verified in a Docker sandbox with no network.
+  github.com/mitul-bhatia/Aegis
 - FLATELY — real-time roommate-matching platform. React 19, Redux Toolkit,
-  Express 5, MongoDB Atlas, Socket.IO. Socket sync <45ms, match precision
-  94.2%, uptime 99.9%. github.com/mitul-bhatia/flately
+  Express 5, MongoDB Atlas, Socket.IO. 7 Prisma models, two-stage weighted
+  matching, 53 tests. github.com/mitul-bhatia/flately
 - AGROVERS — AI soil/crop intelligence. FastAPI, LangChain, FAISS RAG.
-  Rec reliability +35%, retrieval latency <85ms, soil analysis acc. 96.8%.
+  484-chunk index from 10 documents, retrieval hit@3 95.8%, 108 tests.
   github.com/mitul-bhatia/agrovers_wow
 - Secondary: CreditSense (RBI lending compliance, LightRAG+Groq), GEN AI Loan
   Approval Classifier (XGBoost+LlamaIndex), F1 Race Strategy Intelligence
@@ -142,7 +143,7 @@ pill shapes, one signature interaction per section maximum.
    pattern natively in this repo's own token system (0px radius, ink/amber
    palette, no soft shadows):
    - Sliding Number: animated count-up for every hard metric shown in
-     ProjectCard.tsx (24ms, 99.8%, 94.2%, +35%, etc.) — triggers once on
+     ProjectCard.tsx (4 agents, 15 tests, 484 chunks, etc.) — triggers once on
      scroll-into-view, counts from 0 to the real value.
    - Magnetic: extend CustomCursor.tsx / ui buttons with a cursor-follow
      attraction effect within ~40px of hover targets.

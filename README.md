@@ -29,7 +29,7 @@ Built with **Next.js App Router**, **TypeScript**, and **Tailwind CSS**. Built f
 
 - `/` — Home (Act I: Orientation, Three Pillars, Featured AEGIS Plate)
 - `/work` — Work Index (3 Flagship Case Studies + 4 Secondary Systems)
-- `/work/aegis` — Flagship: Multi-Agent AI Security & Guardrail Engine (<24ms, 5-node pipeline)
+- `/work/aegis` — Flagship: Multi-Agent AI Security & Guardrail Engine (4 agents, 5-node pipeline)
 - `/work/flately` — Flagship: Full-Stack & Real-Time Roommate Matching (React 19, Socket.IO, Redis)
 - `/work/agrovers` — Flagship: AI Soil & Crop Intelligence (FAISS RAG, LangChain)
 - `/work/creditsense` — Secondary: RBI Lending Compliance Engine

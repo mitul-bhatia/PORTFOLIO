@@ -17,7 +17,7 @@ A running Next.js app that looks like the notebook **before** any clever motion 
 3. Fraunces / Inter / IBM Plex Mono via `next/font`
 4. `PaperRoot` + Haikei SVG generated and dropped in
 5. `Masthead` + `FooterFolio` + empty `PageSheet` for every route in 05
-6. Port `content/` from `02-SOURCE-OF-TRUTH.md` (CGPA 9.80)
+6. Port `content/` from `02-SOURCE-OF-TRUTH.md` (CGPA 9.2)
 7. Resume + portrait + project stills into `/public/assets` (placeholders if missing)
 8. `README` for local env: **no keys required yet**
 

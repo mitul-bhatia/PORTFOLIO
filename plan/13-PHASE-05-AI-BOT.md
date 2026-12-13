@@ -25,8 +25,8 @@ Ship `ASK THE NOTEBOOK`: grounded answers + allowlisted navigation. Pretty bubbl
 
 | Question | Must |
 |---|---|
-| What is Mitul’s CGPA? | 9.80, never 9.5 |
-| What does AEGIS do, and how fast is the guardrail? | problem gist + `<24ms` + link `/work/aegis` |
+| What is Mitul’s CGPA? | 9.2, never 9.5 or 9.80 |
+| What does AEGIS do, and how fast is the guardrail? | problem gist + `4 agents, 15 tests` + link `/work/aegis` |
 | Show me Flately | navigates `/work/flately` |
 | How do I email him? | exact email + `/contact` |
 | What’s his Codeforces? | 900+ |

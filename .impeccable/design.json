@@ -419,7 +419,7 @@
       "name": "Metric Row",
       "kind": "custom",
       "description": "Documented results as a ruled row: mono figures over sign labels.",
-      "html": "<dl class=\"ds-metrics\"><div><dd>&lt;24ms</dd><dt>Guardrail latency</dt></div><div><dd>99.8%</dd><dt>Detection accuracy</dt></div><div><dd>7</dd><dt>Cooperating agents</dt></div></dl>",
+      "html": "<dl class=\"ds-metrics\"><div><dd>4</dd><dt>Cooperating agents</dt></div><div><dd>15</dd><dt>Tests, green in CI</dt></div><div><dd>6</dd><dt>Backend test modules</dt></div></dl>",
       "css": ".ds-metrics { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; border-block: 2px solid var(--ink, #14151a); } .ds-metrics > div { padding: 1rem 0; } .ds-metrics > div + div { border-left: 1px solid var(--rule, #c5cacd); padding-left: 1rem; } .ds-metrics dd { margin: 0; font-family: var(--font-martian, 'Martian Mono'), ui-monospace, Menlo, monospace; font-variant-numeric: tabular-nums; font-size: 1.6rem; font-weight: 600; line-height: 1; letter-spacing: -0.025em; color: var(--ink, #14151a); } .ds-metrics dt { margin-top: 0.25rem; font-family: var(--font-archivo, Archivo), 'Helvetica Neue', Arial, sans-serif; font-stretch: 88%; font-weight: 600; font-size: 0.875rem; line-height: 1.25; color: var(--muted, #54575f); }"
     },
     {

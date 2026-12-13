@@ -33,8 +33,8 @@ Grounding pack = `02-SOURCE-OF-TRUTH.md` compiled into `content/bot/knowledge.md
 
 | Intent examples | Grounded behavior |
 |---|---|
-| Who are you / who is Mitul | Bio + title + school + 9.80 |
-| CGPA | **9.80 / 10.0** only |
+| Who are you / who is Mitul | Bio + title + school + 9.2 |
+| CGPA | **9.2 / 10.0** only |
 | AEGIS / guardrails / latency | Three metrics + offer `/work/aegis` |
 | Flately / roommates | Metrics + `/work/flately` |
 | Agrovers / soil | Metrics + `/work/agrovers` |
@@ -86,7 +86,7 @@ Streaming: nice-to-have in Phase 05; non-streaming is acceptable for v1.
 ## Personality rules
 
 - Short paragraphs, one question back at most
-- Numbers copied exactly (`<24ms`, not `about 24 milliseconds` unless asked to explain)
+- Numbers copied exactly (`15 tests`, not `about fifteen tests` unless asked to explain)
 - English, no emoji spam; one optional ● stamp matching the hero
 - Bubbly motion: panel spring, chip press. Not slangy copy
 

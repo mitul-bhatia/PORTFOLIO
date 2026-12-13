@@ -31,7 +31,7 @@ If copy, the bot, SEO, or a case study disagree with this file, **this file wins
 
 | Topic | Decision | Do not use |
 |---|---|---|
-| CGPA | **9.80 / 10.0** (resume, through Semester 4) | 9.5 / 10.0 in any UI, meta, or bot answer |
+| CGPA | **9.2 / 10.0** (resume, through Semester 4) | 9.5 / 10.0 and 9.80 / 10.0 anywhere |
 | React on Flately | **React 19** as project fact | Do not “fix” Flately copy to React 18 |
 | Site stack for this rebuild | Next.js App Router + React 19 + TypeScript | Mixing React 18 site with React 19 copy without noting it |
 | Hero | Multi-page Home with a strong first viewport; **optional** long scrollytelling chapter — not the whole product | Assuming the entire site is a 400vh WebGL scene |
@@ -44,7 +44,7 @@ If copy, the bot, SEO, or a case study disagree with this file, **this file wins
 - **Degree:** B.Tech in Artificial Intelligence
 - **School:** Newton School of Technology, Rishihood University
 - **Years:** 2024 – 2028 (Class of 2028, currently Semester 5 as of the source extract)
-- **CGPA:** 9.80 / 10.0
+- **CGPA:** 9.2 / 10.0
 - **Class XII:** Shri Chetanya TechnoSchool — 80.2%
 - **Class X:** St. Joseph Academy — 95.2%
 - **LeetCode:** 1400+
@@ -76,7 +76,7 @@ Architecting autonomous coordination loops, RAG pipelines, and high-reliability 
 
 ### About bio (CGPA corrected)
 
-I am an AI Systems Engineer currently pursuing a B.Tech in Artificial Intelligence at Newton School of Technology, Rishihood University (Class of 2028), holding a CGPA of 9.80/10.0.
+I am an AI Systems Engineer currently pursuing a B.Tech in Artificial Intelligence at Newton School of Technology, Rishihood University (Class of 2028), holding a CGPA of 9.2/10.0.
 
 My technical focus lies at the intersection of agentic orchestration loops, memory consistency, and predictable scaling runtimes. When I am not designing state machines in LangGraph, I test my skills algorithmically: I am rated 1400+ on LeetCode and 900+ on Codeforces.
 
@@ -133,7 +133,7 @@ Proof: High-throughput asynchronous services wrapping event loops on autoscaling
 - Tag: Multi-Agent AI Security & Guardrail Engine
 - Problem: Production multi-agent systems face severe risks from untrusted prompt injections, rogue tool calls, and payload leaks. Aegis enforces real-time AST policy evaluation, strict memory isolation, and automated zero-human threat remediation.
 - Stack: FastAPI, Python, LangChain, Semgrep, React, Next.js, Docker
-- Metrics: Guardrail latency **<24ms** · Injection recall **99.8%** · Zero-human intervention **100%**
+- Metrics: **4 agents** · **6 backend test modules, 15 tests** · **Docker sandbox with no network**
 - Reflection: Autonomous multi-agent guardrails filtering malicious payloads and enforcing strict execution bounds before tools execute.
 - Nodes: Payload Ingest → Semgrep AST Scan → Memory Isolation → Threat Evaluator → Sanitized Output
 - GitHub: https://github.com/mitul-bhatia/Aegis
@@ -144,7 +144,7 @@ Proof: High-throughput asynchronous services wrapping event loops on autoscaling
 - Tag: Full-Stack & Real-Time
 - Problem: Matching compatible roommates requires complex multi-factor preference scoring, real-time message routing, and reliable state delivery under peak traffic without latency spikes.
 - Stack: React 19, Redux Toolkit, Express 5, MongoDB Atlas, Socket.IO, Node.js
-- Metrics: Socket sync **<45ms** · Match precision **94.2%** · Uptime **99.9%**
+- Metrics: **7 Prisma models** · **weighted 0-100 matching** · **53 tests**
 - Reflection: Implement horizontal Redis Pub/Sub scaling across WebSocket worker instances to handle high concurrent chat volume with zero message loss.
 - Nodes: Client Dispatch → Socket.IO Gateway → Redis Pub/Sub → Scoring Engine → Match Resolver
 - GitHub: https://github.com/mitul-bhatia/flately
@@ -155,7 +155,7 @@ Proof: High-throughput asynchronous services wrapping event loops on autoscaling
 - Tag: AI Soil & Crop Intelligence (Dec 2025)
 - Problem: Agricultural soil testing and crop selection lack deterministic multi-factor analysis, resulting in yield losses due to unoptimized N-P-K nutrient application and poor weather integration.
 - Stack: FastAPI, LangChain, FAISS RAG, Python, React
-- Metrics: Rec reliability **+35%** · Retrieval latency **<85ms** · Soil analysis acc. **96.8%**
+- Metrics: **484-chunk FAISS index from 10 documents** · **retrieval hit@3 95.8%** · **108 tests**
 - Reflection: Integrate multi-modal satellite spectral imagery to automatically validate soil nitrogen-phosphorus-potassium readings and soil moisture.
 - Nodes: Telemetry Ingest → Embedding Encoder → FAISS Vector Store → LangChain Loop → Yield Advisory
 - GitHub: https://github.com/mitul-bhatia/agrovers_wow

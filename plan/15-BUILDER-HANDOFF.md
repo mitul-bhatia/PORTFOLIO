@@ -37,7 +37,7 @@ Then implement ONLY the current phase file Mitul names
 (09 through 14). Default if unspecified: Phase 01 only.
 
 LOCKED:
-- CGPA 9.80/10.0 everywhere. Never 9.5.
+- CGPA 9.2/10.0 everywhere. Never 9.5 or 9.80.
 - Option A+: parchment/ink/sienna, 0px radius, shadow-notebook only.
   Modular page shells + one signature motion per surface.
 - Bot: grounded + navigate allowlisted routes. No hallucinated jobs/metrics.

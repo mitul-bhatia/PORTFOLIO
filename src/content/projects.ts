@@ -33,11 +33,11 @@ export const PROJECTS: Project[] = [
     tag: 'Multi-Agent AI Security & Guardrail Engine',
     isFlagship: true,
     problem:
-      'A four-agent remediation pipeline. It triages Semgrep findings with AST awareness, writes a patch, reviews it and opens the pull request. Exploit checks run inside a locked-down Docker container.',
+      'A four-agent remediation pipeline. It triages Semgrep findings with AST awareness, writes a patch, reviews it and opens the pull request. Every patch is verified in a Docker sandbox with no network, all capabilities dropped and a read-only mount.',
     stack: ['FastAPI', 'Python', 'LangChain', 'Semgrep', 'React', 'Next.js', 'Docker'],
     metrics: [
       { label: 'Cooperating agents', value: '4' },
-      { label: 'Backend test modules', value: '6' },
+      { label: 'Tests, green in CI', value: '15' },
       { label: 'Sandbox', value: 'No network' },
     ],
     reflection:
@@ -59,12 +59,12 @@ export const PROJECTS: Project[] = [
     tag: 'Full-Stack & Real-Time',
     isFlagship: true,
     problem:
-      'A real-time housing and roommate matching product with multi-factor preference scoring, concurrent chat, and low-latency state delivery.',
+      'Two-stage roommate matching: hard eligibility first (same city, overlapping budget, mutual gender preference), then a 0-100 weighted score across cleanliness, sleep, habits and social level. A mutual opt-in opens a Socket.IO chat, with a Redis adapter so state carries across server instances.',
     stack: ['React 19', 'Redux Toolkit', 'Express 5', 'MongoDB Atlas', 'Socket.IO', 'Redis', 'Node.js'],
     metrics: [
+      { label: 'Tests', value: '53' },
+      { label: 'Prisma models', value: '7' },
       { label: 'Sync layer', value: 'Redis Pub/Sub' },
-      { label: 'Matching', value: 'Multi-factor' },
-      { label: 'State transport', value: 'WebSocket' },
     ],
     reflection:
       'Redis Pub/Sub lets WebSocket workers scale horizontally while keeping chat state and matching updates responsive across instances.',
@@ -85,12 +85,12 @@ export const PROJECTS: Project[] = [
     tag: 'AI Soil & Crop Intelligence',
     isFlagship: true,
     problem:
-      'An AI assistant that turns raw soil inputs into crop and fertilizer recommendations for low-connectivity, low-literacy users.',
+      'Walks a farmer through soil tests they can run at home, validates every answer, and turns them into crop and fertilizer advice in Hindi or English. Retrieval runs over a 484-chunk FAISS index built from 10 soil and crop documents, and three report agents write the PDF.',
     stack: ['FastAPI', 'LangChain', 'FAISS RAG', 'Python', 'React'],
     metrics: [
-      { label: 'Answers', value: 'Grounded' },
-      { label: 'Retrieval', value: 'FAISS RAG' },
-      { label: 'Validation', value: 'Multi-stage' },
+      { label: 'Knowledge base', value: '484 chunks' },
+      { label: 'Retrieval hit@3', value: '95.8%' },
+      { label: 'Tests', value: '108' },
     ],
     reflection:
       'The system combines retrieval with multi-stage validation so recommendations remain useful when source inputs are incomplete or inconsistent.',

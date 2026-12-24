@@ -50,7 +50,7 @@ export const PROFILE: Profile = {
   subtitle: 'Agentic Systems & LLM Infrastructure',
   email: 'mitul.bhatia2024@nst.rishihood.edu.in',
   phone: '+91 76686 46665',
-  location: 'Sonipat, Haryana, India',
+  location: 'Dehradun, Uttarakhand, India',
   domain: 'https://mitulb95.dev',
   alternateNames: ['mitulb95', 'mitul-bhatia', 'Mitul Bhatai', 'Mitul Bhatia NST', 'mitulb05'],
   keywords: [
@@ -110,12 +110,12 @@ export const PROFILE: Profile = {
   cgpa: '9.2 / 10.0',
   academicStatus: 'Currently in Semester 5',
   classXII: {
-    school: 'Shri Chetanya TechnoSchool',
-    percentage: '80.2%',
+    school: 'Shri Chaitanya High School',
+    percentage: '8.1 / 10.0',
   },
   classX: {
-    school: 'St. Joseph Academy',
-    percentage: '95.2%',
+    school: "St. Joseph's Academy, Dehradun",
+    percentage: '95.0%',
   },
   ratings: {
     leetcode: '1400+',
@@ -124,9 +124,20 @@ export const PROFILE: Profile = {
   aiStudio: {
     tenure: '2025 - 2026',
     description:
-      'Selected for the competitive AI Studio cohort with dedicated GPU compute for agentic and RAG projects.',
+      'Selected as one of two teams university-wide for the Rishihood AI Studio, with GPU-cluster access for agentic and RAG work.',
   },
   experience: [
+    {
+      role: 'AI Engineering Intern',
+      organization: 'eBibil Technologies',
+      tenure: 'Oct 2026 - Present',
+      context: 'Current role · AI model training and business automation',
+      skills: ['Python', 'Model training', 'Web development', 'Workflow automation'],
+      details: [
+        'Work on AI model training for client and internal projects, alongside web development across client-facing and internal applications.',
+        'Build B2B sales-funnel automation and replace repetitive business tasks with automated workflows.',
+      ],
+    },
     {
       role: 'Software Developer & QA Tester',
       organization: 'Kolably',
@@ -161,6 +172,7 @@ export const PROFILE: Profile = {
     },
   ],
   honors: [
+    { title: 'WorldQuant BRAIN Consultant Program', detail: 'Selected through quantitative alpha research' },
     { title: 'Tata Data Visualisation', detail: 'Forage Job Simulation · Jan 2026' },
     { title: 'Mumbai Hacks', detail: 'Prototype and presentation participant' },
   ],
@@ -168,9 +180,9 @@ export const PROFILE: Profile = {
   positioning:
     'I build AI and backend systems and I care whether they hold up. Below is the work I would show you first.',
   bio:
-    'I am an AI and full-stack engineering student at Newton School of Technology, Rishihood University. My work spans agent orchestration, retrieval systems, backend APIs, and real-time product experiences.\n\nI care about the parts that make an AI system dependable: clear state, useful guardrails, grounded retrieval, and software that remains understandable after the demo.',
+    'I am an AI and full-stack engineering student at Newton School of Technology, Rishihood University, and currently an AI engineering intern at eBibil Technologies. My work spans agent orchestration, retrieval systems, backend APIs, and real-time product experiences.\n\nI care about the parts that make an AI system dependable: clear state, useful guardrails, grounded retrieval, and software that remains understandable after the demo.',
   resumeSummary:
-    'AI and full-stack engineering student with startup experience at Kolably (software development and QA) and Raindeer.social (AI contributor), hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, with a 9.2 CGPA at Newton School of Technology.',
+    'AI and full-stack engineering student, currently an AI engineering intern at eBibil Technologies, with earlier startup experience at Kolably (software development and QA) and Raindeer.social (AI contributor), hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, with a 9.2 CGPA at Newton School of Technology.',
   metaDescription:
     'Official portfolio of Mitul Bhatia (mitulb95) — AI and Full-Stack Engineer. Building agentic systems, LangGraph multi-agent workflows, RAG pipelines, FastAPI services, and production web applications.',
   openGraphDescription:

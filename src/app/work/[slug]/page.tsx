@@ -220,15 +220,15 @@ export default async function CaseStudyPage({
               <span className="mt-2 text-muted">{nextProject.tag}</span>
             </Link>
             <Link
-              href="/news"
+              href="/work"
               className="group flex flex-col rounded-md border-2 border-ink bg-panel p-6 transition-colors hover:bg-[var(--elevated)]"
             >
-              <span className="t-sign text-muted">Off the clock</span>
+              <span className="t-sign text-muted">Keep going</span>
               <span className="t-h3 mt-5 flex items-center gap-2">
-                What I&apos;m reading
+                The full work index
                 <ArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
               </span>
-              <span className="mt-2 text-muted">This week&apos;s AI and DevOps headlines.</span>
+              <span className="mt-2 text-muted">Every case study and smaller build in one place.</span>
             </Link>
             <Link
               href="/contact"

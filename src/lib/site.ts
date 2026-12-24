@@ -14,7 +14,7 @@ function normalizeSiteUrl(value: string): string {
 export const SITE_URL = normalizeSiteUrl(
   process.env.NEXT_PUBLIC_SITE_URL || process.env.SITE_URL || PROFILE.domain
 );
-export const CONTENT_UPDATED_AT = '2026-09-29';
+export const CONTENT_UPDATED_AT = '2026-12-24';
 
 export function absoluteUrl(path = '/'): string {
   return new URL(path, `${SITE_URL}/`).toString();

@@ -7,17 +7,10 @@ import { BranchList } from '@/components/lines/BranchList';
 import { ContactBand } from '@/components/lines/ContactBand';
 import { NightTheme } from '@/components/fx/NightTheme';
 import { PhotoTrail } from '@/components/fx/PhotoTrail';
-import { ReadingStrip } from '@/components/proof/ReadingStrip';
 import { ArrowRight } from '@/components/ui/icons';
 import { FLAGSHIP_PROJECTS, SECONDARY_PROJECTS } from '@/content/projects';
-import { getNewsEdition } from '@/lib/news/edition';
 
-export const revalidate = 21600;
-
-export default async function HomePage() {
-  const edition = await getNewsEdition().catch(() => null);
-  const reading = edition?.status === 'ready' ? edition.items.slice(0, 3) : [];
-
+export default function HomePage() {
   return (
     <>
       <NightTheme />
@@ -80,7 +73,6 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <ReadingStrip items={reading} />
 
       <ContactBand />
     </>

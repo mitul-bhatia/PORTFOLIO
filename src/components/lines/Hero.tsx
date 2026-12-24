@@ -55,7 +55,7 @@ export function Hero() {
           </div>
           <dl className="night-facts">
             <div>
-              <dt className="t-sign text-muted">Latest role</dt>
+              <dt className="t-sign text-muted">Now</dt>
               <dd className="font-semibold leading-snug">
                 {latest.role}, {latest.organization}
                 <span className="t-data mt-1 block font-normal text-muted">{latest.tenure}</span>

@@ -176,13 +176,25 @@
 }
 
 @media (max-width: 1023px) {
+  /* On phones and tablets the chat is a full-width sheet with its own close
+     button, so the robot steps out of the way instead of floating up over the
+     page behind it. */
   .pet-dock[data-open='true'] {
-    bottom: calc(80svh - 22px);
+    display: none;
   }
 
-  .pet-dock[data-open='true'] .pet-bot {
-    width: 64px;
-    height: 70px;
+  /* The first screen belongs to the hero. Pip arrives once it is scrolled past,
+     so he never sits on the name, the pill or the facts card. */
+  .pet-dock[data-past-hero='false'] {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+  }
+  .pet-dock {
+    transition:
+      opacity 320ms var(--ease-out),
+      transform 320ms var(--ease-out),
+      bottom var(--dur-3) var(--ease-out);
   }
 }
 

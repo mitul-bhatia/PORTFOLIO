@@ -10,7 +10,7 @@ import { PET_NAME } from '@/content/pet';
 export const revalidate = 21600;
 
 export const metadata: Metadata = {
-  title: 'AI & DevOps Reading Digest — Mitul Bhatia',
+  title: { absolute: 'AI & DevOps Reading Digest — Mitul Bhatia' },
   description: 'Recent AI, LLM systems, and DevOps engineering reading collected for Mitul Bhatia’s portfolio.',
   ...pageMetadata({
     path: '/news',

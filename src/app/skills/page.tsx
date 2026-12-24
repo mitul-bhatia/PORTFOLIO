@@ -6,7 +6,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Engineering Skills & Tech Stack — Mitul Bhatia',
+  title: { absolute: 'Engineering Skills & Tech Stack — Mitul Bhatia' },
   description:
     'The languages, frameworks, databases, and tools Mitul Bhatia uses across AI systems, LangGraph agent workflows, and full-stack products.',
   ...pageMetadata({

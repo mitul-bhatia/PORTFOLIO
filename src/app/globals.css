@@ -924,17 +924,17 @@ html.js [data-reveal='wipe']:not([data-in]) > * {
   }
 }
 
-/* On phones Pip waits at the edge and steps in when it has something to show. */
+/* On phones Pip is a small, fully visible button. He no longer speaks unprompted,
+   so a half-hidden dock would just be a clipped sliver at the edge. */
 @media (max-width: 639px) {
+  /* Bottom-right, clear of the hero, with room to tap. */
   .pet-dock {
-    transition: transform 420ms var(--ease-out);
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
   }
   .pet-dock .pet-bot {
-    width: 64px;
-    height: 70px;
-  }
-  .pet-dock:not([data-awake='true']):not(:focus-within) {
-    transform: translateX(72%);
+    width: 60px;
+    height: 66px;
   }
 }
 

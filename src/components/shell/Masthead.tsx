@@ -12,7 +12,6 @@ const NAV_LINKS = [
   { href: '/work', label: 'Work' },
   { href: '/about', label: 'About' },
   { href: '/skills', label: 'Skills' },
-  { href: '/news', label: 'Reading' },
   { href: '/contact', label: 'Contact' },
 ];
 

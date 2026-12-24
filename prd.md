@@ -87,7 +87,7 @@ fixed (dead files, ad-hoc shadow values, terminal-log copy, etc).
 === IDENTITY / CONTENT (source of truth — do not invent or alter facts) ===
 Name: Mitul Bhatia · AI/CS undergrad, B.Tech Artificial Intelligence, Newton
 School of Technology, Rishihood University, Class of 2028 (Sem 5).
-Location: Sonipat, Haryana, India. Email: mitul.bhatia2024@nst.rishihood.edu.in
+Location: Dehradun, Uttarakhand, India. Email: mitul.bhatia2024@nst.rishihood.edu.in
 GitHub: github.com/mitul-bhatia · LeetCode 1400+ · Codeforces 900+
 CGPA: 9.2 / 10.0 (see §2)
 AI Studio cohort member (2025–present) — dedicated GPU cluster access.

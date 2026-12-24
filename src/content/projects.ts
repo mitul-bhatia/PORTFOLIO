@@ -36,9 +36,9 @@ export const PROJECTS: Project[] = [
       'A four-agent remediation pipeline. It triages Semgrep findings with AST awareness, writes a patch, reviews it and opens the pull request. Exploit checks run inside a locked-down Docker container.',
     stack: ['FastAPI', 'Python', 'LangChain', 'Semgrep', 'React', 'Next.js', 'Docker'],
     metrics: [
-      { label: 'Cooperating agents', value: '4' },
-      { label: 'Backend test modules', value: '6' },
-      { label: 'Sandbox', value: 'No network' },
+      { label: 'Agents in the loop', value: '4' },
+      { label: 'Tests in CI', value: '15' },
+      { label: 'Repo map, 3.7k lines', value: '36 ms' },
     ],
     reflection:
       'Finder, Engineer, Reviewer and PR Creator each have one job, so the path from a finding to a pull request can be read end to end.',
@@ -62,9 +62,9 @@ export const PROJECTS: Project[] = [
       'A real-time housing and roommate matching product with multi-factor preference scoring, concurrent chat, and low-latency state delivery.',
     stack: ['React 19', 'Redux Toolkit', 'Express 5', 'MongoDB Atlas', 'Socket.IO', 'Redis', 'Node.js'],
     metrics: [
-      { label: 'Sync layer', value: 'Redis Pub/Sub' },
-      { label: 'Matching', value: 'Multi-factor' },
-      { label: 'State transport', value: 'WebSocket' },
+      { label: 'Data-layer models', value: '7' },
+      { label: 'Tests passing', value: '53' },
+      { label: 'Team size, led', value: '5' },
     ],
     reflection:
       'Redis Pub/Sub lets WebSocket workers scale horizontally while keeping chat state and matching updates responsive across instances.',
@@ -88,9 +88,9 @@ export const PROJECTS: Project[] = [
       'An AI assistant that turns raw soil inputs into crop and fertilizer recommendations for low-connectivity, low-literacy users.',
     stack: ['FastAPI', 'LangChain', 'FAISS RAG', 'Python', 'React'],
     metrics: [
-      { label: 'Answers', value: 'Grounded' },
-      { label: 'Retrieval', value: 'FAISS RAG' },
-      { label: 'Validation', value: 'Multi-stage' },
+      { label: 'Knowledge chunks', value: '484' },
+      { label: 'Hit@3, 24-question eval', value: '96%' },
+      { label: 'Languages, Hindi + English', value: '2' },
     ],
     reflection:
       'The system combines retrieval with multi-stage validation so recommendations remain useful when source inputs are incomplete or inconsistent.',

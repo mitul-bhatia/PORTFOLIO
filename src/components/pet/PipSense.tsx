@@ -4,10 +4,6 @@ import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { isSiteMood } from '@/lib/moods';
 import { signalPip } from '@/lib/pipSignal';
-import type { PetReaction } from '@/lib/petTypes';
-
-const REACTIONS: PetReaction[] = ['tantrum', 'happy', 'sulk', 'shy'];
-
 /**
  * Lets any section brief Pip as the visitor reaches it:
  * `data-pip-mood`, `data-pip-say`, `data-pip-react`.
@@ -31,12 +27,9 @@ export function PipSense() {
             continue;
           }
           inView.add(entry.target);
-          const { pipMood, pipSay, pipReact } = (entry.target as HTMLElement).dataset;
-          signalPip({
-            mood: isSiteMood(pipMood) ? pipMood : undefined,
-            say: pipSay || undefined,
-            reaction: REACTIONS.includes(pipReact as PetReaction) ? (pipReact as PetReaction) : undefined,
-          });
+          const { pipMood } = (entry.target as HTMLElement).dataset;
+          // Only the face changes as sections come into view. Pip never speaks unprompted.
+          signalPip({ mood: isSiteMood(pipMood) ? pipMood : undefined });
         }
       },
       { rootMargin: '-48% 0px -48% 0px' },

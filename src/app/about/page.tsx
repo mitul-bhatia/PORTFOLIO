@@ -9,7 +9,7 @@ import { PROFILE } from '@/content/profile';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'About Mitul Bhatia — AI & Full-Stack Engineer',
+  title: { absolute: 'About Mitul Bhatia — AI & Full-Stack Engineer' },
   description: 'Mitul Bhatia\'s experience, education, engineering methodology, and background in AI and full-stack systems.',
   ...pageMetadata({
     path: '/about',

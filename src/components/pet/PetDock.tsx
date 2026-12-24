@@ -16,13 +16,6 @@ const preloadChat = () => void import('./PetChat');
 const DESKTOP = '(min-width: 1024px)';
 const SLEEP_AFTER_MS = 60_000;
 
-function formatEdition(iso: string) {
-  const date = new Date(iso);
-  return Number.isNaN(date.getTime())
-    ? 'new reading'
-    : `new edition · ${new Intl.DateTimeFormat('en', { month: 'short', day: 'numeric' }).format(date)}`;
-}
-
 export function PetDock() {
   const pet = usePet();
   const pathname = usePathname() || '/';
@@ -180,16 +173,24 @@ export function PetDock() {
   const statusLine =
     pet.status === 'thinking'
       ? 'thinking…'
-      : pet.freshEdition
-        ? formatEdition(pet.freshEdition)
-        : sleeping
-          ? 'napping'
-          : `${MOOD_META[pet.mood].label.toLowerCase()} · ask me`;
+      : sleeping
+        ? 'napping'
+        : `${MOOD_META[pet.mood].label.toLowerCase()} · ask me`;
 
   const [arrived, setArrived] = useState(false);
   useEffect(() => {
     const timer = window.setTimeout(() => setArrived(true), 3200);
     return () => window.clearTimeout(timer);
+  }, []);
+
+  // On phones the first screen belongs to the hero, so Pip stays out of it and
+  // appears once the visitor has scrolled past it.
+  const [pastHero, setPastHero] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setPastHero(window.scrollY > window.innerHeight * 0.8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
   const pose = offset ? 'point' : bubble?.kind === 'hello' || !arrived ? 'wave' : 'rest';
   const showBubble = bubble && (!open || bubble.kind === 'poke');
@@ -218,6 +219,7 @@ export function PetDock() {
         ref={dockRef}
         className="pet-dock"
         data-open={open ? 'true' : 'false'}
+        data-past-hero={pastHero ? 'true' : 'false'}
         data-awake={open || showBubble || pet.reaction || talking || pet.status === 'thinking' ? 'true' : 'false'}
         data-travelling={offset ? 'true' : 'false'}
         style={offset ? { transform: `translate3d(${offset.x}px, ${offset.y}px, 0)` } : undefined}

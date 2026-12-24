@@ -8,7 +8,7 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 - AI / Full-Stack Engineer
 - Focus: agentic systems and LLM infrastructure
 - Email: mitul.bhatia2024@nst.rishihood.edu.in
-- Location: Sonipat, Haryana, India
+- Location: Dehradun, Uttarakhand, India
 - GitHub: https://github.com/mitul-bhatia
 - LinkedIn: https://linkedin.com/in/mitul-bhatia
 - X: https://x.com/mitulb05

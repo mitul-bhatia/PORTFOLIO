@@ -18,7 +18,7 @@ If copy, the bot, SEO, or a case study disagree with this file, **this file wins
 | Subtitle | Agentic Systems & LLM Infrastructure |
 | Email | mitul.bhatia2024@nst.rishihood.edu.in |
 | Phone | +91 76686 46665 (Contact page / resume; **do not** put in hero or bot greeting) |
-| Location | Sonipat, Haryana, India |
+| Location | Dehradun, Uttarakhand, India |
 | Domain | https://mitulbhatia.dev |
 | GitHub | https://github.com/mitul-bhatia |
 | LinkedIn | https://linkedin.com/in/mitul-bhatia |

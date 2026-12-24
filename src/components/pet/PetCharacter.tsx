@@ -22,9 +22,15 @@ interface PetCharacterProps {
   className?: string;
 }
 
-const INK = 'var(--ink)';
-const FACE = 'var(--paper-soft)';
-const ACCENT = 'var(--accent)';
+/**
+ * Pip carries his own palette. The theme tokens invert on the night home page
+ * (--ink becomes light, --paper-soft becomes a near-transparent white), which
+ * left a white screen with a white face on it. Fixed colours keep the face
+ * readable on every ground.
+ */
+const INK = '#14151a';
+const FACE = '#fbf9f4';
+const ACCENT = '#d8a02b';
 
 /** Eyes centred at (47,58) and (73,58) on the screen. */
 function Eyes({ mood, status, reaction, blink }: { mood: SiteMood; status: PetFaceStatus; reaction: PetReaction | null; blink: boolean }) {
@@ -249,7 +255,7 @@ export function PetCharacter({
     };
   }, [track, reduced]);
 
-  const chest = lane === 'edition' ? ACCENT : lane === 'general' ? 'var(--muted)' : lane === 'record' ? INK : 'var(--border-notebook)';
+  const chest = lane === 'edition' ? ACCENT : lane === 'general' ? '#6b7280' : lane === 'record' ? INK : '#c7ccd6';
   const screenEdge = reaction === 'tantrum' ? ACCENT : INK;
 
   return (

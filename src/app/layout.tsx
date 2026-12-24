@@ -114,8 +114,8 @@ const portfolioJsonLd = {
       telephone: PROFILE.phone,
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'Sonipat',
-        addressRegion: 'Haryana',
+        addressLocality: 'Dehradun',
+        addressRegion: 'Uttarakhand',
         addressCountry: 'IN',
       },
       alumniOf: [
@@ -164,6 +164,10 @@ const portfolioJsonLd = {
         'Redis',
         'AI Security & Guardrails',
       ],
+      worksFor: {
+        '@type': 'Organization',
+        name: 'eBibil Technologies',
+      },
       mainEntityOfPage: SITE_URL,
     },
     {

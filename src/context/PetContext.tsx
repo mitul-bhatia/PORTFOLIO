@@ -403,8 +403,9 @@ export function PetProvider({ children }: { children: React.ReactNode }) {
     }
   }, [pathname, tourIndex, endTour]);
 
-  // ── First visit hello, then one remark per page per session ──
+  // ── Pip stays quiet until he is asked. The dock and the chat are still there. ──
   useEffect(() => {
+    return;
     if (open || activeGuide || tourIndex !== null) return;
     const helloShown = readSession(HELLO_KEY);
     const delay = helloShown ? 4500 : 1200;

@@ -8,7 +8,7 @@ import { ContactBand } from '@/components/lines/ContactBand';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Selected Engineering Work & AI Projects — Mitul Bhatia',
+  title: { absolute: 'Selected Engineering Work & AI Projects — Mitul Bhatia' },
   description: 'Selected agentic, backend, data, and full-stack projects by Mitul Bhatia with architecture diagrams and documented metrics.',
   ...pageMetadata({
     path: '/work',

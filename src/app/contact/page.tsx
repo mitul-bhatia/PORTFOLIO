@@ -4,7 +4,7 @@ import { ContactBlock } from '@/components/proof/ContactBlock';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Contact Mitul Bhatia — AI & Full-Stack Engineer',
+  title: { absolute: 'Contact Mitul Bhatia — AI & Full-Stack Engineer' },
   description: 'Direct contact channels, email, phone, resume, and engineering profiles for Mitul Bhatia.',
   ...pageMetadata({
     path: '/contact',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
       'Mitul Bhatia Resume',
       'Mitul Bhatia GitHub',
       'Mitul Bhatia LinkedIn',
-      'Mitul Bhatia Sonipat Haryana',
+      'Mitul Bhatia Dehradun Uttarakhand',
     ],
   }),
 };

@@ -19,48 +19,55 @@
 \newcommand{\BODY}{\fontsize{9.4}{11.6}\selectfont}
 \newcommand{\ulink}[2]{\leavevmode\pdfstartlink attr{/Border[0 0 0]} user{/Subtype/Link/A<</S/URI/URI(#1)>>}#2\pdfendlink}
 
-% ---- vertical spacing, one value per gap (all in bp) ----
-\def\VTop{15.475bp}
-\def\VGoldRule{8.000bp}
-\def\VContactA{-1.026bp}
-\def\VContactB{0.996bp}
-\def\VSecGapI{8.812bp}
-\def\VSecGapII{4.970bp}
-\def\VSecGapIII{4.263bp}
-\def\VSecGapIV{4.263bp}
-\def\VSecGapV{4.973bp}
-\def\VSecFirstI{-2.396bp}
-\def\VSecFirstII{-2.396bp}
-\def\VSecFirstIII{-5.236bp}
-\def\VSkillsFirst{-4.688bp}
-\def\VCourseFirst{-5.962bp}
-\def\VEntryEduI{-0.499bp}
+% ---------- horizontal grid (bp) ----------
+\def\SepGap{3.980bp}      % either side of a | separator in the header and link rows
+\def\PipeGap{2.730bp}     % either side of the pipe after a project name
+\def\BulletIndent{3.277bp}% bullet left edge, from the text margin
+\def\BulletSep{2.080bp}   % extra gap between the bullet and its text
+\def\BulletRise{0.680bp}  % dot sits this far above the text baseline (optical centring)
+
+\newcommand{\sep}{\hspace*{\SepGap}\textbar\hspace*{\SepGap}}
+
+% ---------- vertical grid (bp, measured from the rendered page) ----------
+\def\VTop{15.475bp}        % top of the type area to the name baseline
+\def\VGoldRule{1.992bp}    % glue, measured: gold bar 13.95bp below the name baseline
+\def\VContactA{4.982bp}    % glue, measured: contact line 1 15.94bp below the bar
+\def\VContactB{0.996bp}    % contact line 1 to contact line 2
+\def\VSecGapI{8.812bp}     % last body baseline to a section heading baseline
+\def\VSecGapII{4.532bp}
+\def\VSecGapIII{3.050bp}
+\def\VSecGapIV{3.053bp}
+\def\VSecGapV{4.393bp}
+\def\VSecRuleGap{-6.477bp} % heading baseline to the rule (rule sits 5.23bp below it)
+\def\VSecFirstI{5.281bp}   % rule to the first line of the section (14.20bp below the rule)
+\def\VSecFirstII{5.291bp}
+\def\VSecFirstIII{2.441bp}
+\def\VSkillsFirst{5.819bp}
+\def\VCourseFirst{2.395bp}
+\def\VEntryEduI{-0.499bp}  % between education entries
 \def\VEntryEduII{-0.498bp}
-\def\VEntryExpII{4.095bp}
+\def\VEntryExpII{4.095bp}  % last bullet of an experience entry to the next entry
 \def\VEntryExpIII{4.096bp}
-\def\VEntryProjII{3.217bp}
+\def\VEntryProjII{3.217bp} % last bullet of a project to the next project
 \def\VEntryProjIII{3.218bp}
-\def\VLinksI{-0.647bp}
+\def\VLinksI{-0.647bp}     % entry head to its link row
 \def\VLinksII{-0.647bp}
 \def\VLinksIII{-0.647bp}
-\def\VBfI{-0.444bp}
+\def\VBfI{-0.444bp}        % entry head to its first bullet
 \def\VBfII{-0.444bp}
 \def\VBfIII{-0.444bp}
 \def\VBfIV{-0.777bp}
 \def\VBfV{-0.777bp}
 \def\VBfVI{-0.777bp}
-\def\EduStretch{0.9483}
-\def\SkillStretch{0.8820}
-\def\BulletIndent{3.277bp}
-\def\BulletSep{0.000bp}
+\def\EduStretch{0.9483}    % tabular leading for the two-line entry heads
+\def\SkillStretch{0.8820}  % tabular leading for the skills table
 
-% ---- structure ----
+% ---------- structure ----------
 \newcommand{\sechead}[1]{%
   {\color{navy}\fontsize{11}{13}\selectfont\bfseries\scshape #1\par}%
   \vspace{\VSecRuleGap}%
   {\color{navy}\rule{\textwidth}{0.5pt}\par}%
 }
-\def\VSecRuleGap{1.2bp}
 \newcommand{\subhead}[4]{%
   \par{\BODY\renewcommand{\arraystretch}{\EduStretch}%
    \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}%
@@ -71,14 +78,15 @@
 \newcommand{\projhead}[3]{%
   \par{\BODY\renewcommand{\arraystretch}{\EduStretch}%
    \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}%
-     \textbf{#1}\enspace\textbar\enspace #2 & #3%
+     \textbf{#1}\hspace*{\PipeGap}\textbar\hspace*{\PipeGap}#2 & #3%
    \end{tabular*}\par}%
 }
 \newcommand{\projlinks}[1]{%
   \par{\BODY\noindent\color{egreen}#1\par}%
 }
 \newcommand{\bitem}[1]{%
-  \par{\BODY\noindent\hspace*{\BulletIndent}{\color{egreen}\fontsize{7}{7}\selectfont$\bullet$}%
+  \par{\BODY\noindent\hspace*{\BulletIndent}%
+  \raisebox{\BulletRise}{\color{egreen}\fontsize{7}{7}\selectfont$\bullet$}%
   \hspace*{\BulletSep}\ #1\par}}
 
 \begin{document}
@@ -88,9 +96,9 @@
 \vspace{\VGoldRule}
 {\centering{\color{gold}\rule{90.709bp}{1.096bp}\par}}
 \vspace{\VContactA}
-{\centering{\fontsize{9}{11}\selectfont +91 76686 46665\ $|$\ \ulink{mailto:mitul.bhatia2024@nst.rishihood.edu.in}{mitul.bhatia2024@nst.rishihood.edu.in}\ $|$\ Dehradun, Uttarakhand\par}}
+{\centering{\fontsize{9}{11}\selectfont +91 76686 46665\sep\ulink{mailto:mitul.bhatia2024@nst.rishihood.edu.in}{mitul.bhatia2024@nst.rishihood.edu.in}\sep Dehradun, Uttarakhand\par}}
 \vspace{\VContactB}
-{\centering{\fontsize{9}{11}\selectfont\color{egreen}\ulink{https://github.com/mitul-bhatia}{github.com/mitul-bhatia}\ $|$\ \ulink{https://linkedin.com/in/mitul-bhatia}{linkedin.com/in/mitul-bhatia}\ $|$\ \ulink{https://leetcode.com/mitul-bhatia}{leetcode.com/mitul-bhatia}\ $|$\ \ulink{https://codeforces.com/profile/mitul-bhatia}{codeforces.com/profile/mitul-bhatia}\par}}
+{\centering{\fontsize{9}{11}\selectfont\color{egreen}\ulink{https://github.com/mitul-bhatia}{github.com/mitul-bhatia}\sep\ulink{https://linkedin.com/in/mitul-bhatia}{linkedin.com/in/mitul-bhatia}\sep\ulink{https://leetcode.com/mitul-bhatia}{leetcode.com/mitul-bhatia}\sep\ulink{https://codeforces.com/profile/mitul-bhatia}{codeforces.com/profile/mitul-bhatia}\par}}
 
 \vspace{\VSecGapI}
 \sechead{Education}
@@ -130,7 +138,7 @@
 \vspace{\VSecFirstIII}
 \projhead{AEGIS}{Agentic vulnerability remediation}{May 2026}
 \vspace{\VLinksI}
-\projlinks{\ulink{https://github.com/mitul-bhatia/Aegis}{\textit{GitHub}}\ $|$\ \ulink{https://aegis-ecru-eta.vercel.app/}{\textit{Demo}}}
+\projlinks{\ulink{https://github.com/mitul-bhatia/Aegis}{\textit{GitHub}}\sep\ulink{https://aegis-ecru-eta.vercel.app/}{\textit{Demo}}}
 \vspace{\VBfIV}
 \bitem{Built a 4-agent pipeline for automated vulnerability remediation.}
 \bitem{Used AST-aware SAST triage to guide targeted patch generation.}
@@ -139,7 +147,7 @@
 \vspace{\VEntryProjII}
 \projhead{Agrovers}{Bilingual soil guidance assistant}{Apr 2026}
 \vspace{\VLinksII}
-\projlinks{\ulink{https://github.com/mitul-bhatia/agrovers_wow}{\textit{GitHub}}\ $|$\ \ulink{https://agrovers-wow-tau.vercel.app/}{\textit{Demo}}}
+\projlinks{\ulink{https://github.com/mitul-bhatia/agrovers_wow}{\textit{GitHub}}\sep\ulink{https://agrovers-wow-tau.vercel.app/}{\textit{Demo}}}
 \vspace{\VBfV}
 \bitem{Built Hindi and English soil guidance in 2 languages, with Whisper speech-to-text and cached gTTS speech output.}
 \bitem{Generated 3-agent PDF reports covering soil, crop and fertilizer recommendations.}
@@ -147,7 +155,7 @@
 \vspace{\VEntryProjIII}
 \projhead{Flately}{Roommate and housing platform}{Mar 2026}
 \vspace{\VLinksIII}
-\projlinks{\ulink{https://github.com/mitul-bhatia/flately}{\textit{GitHub}}\ $|$\ \ulink{https://frontend-roan-one-suwo5dr71s.vercel.app/}{\textit{Demo}}}
+\projlinks{\ulink{https://github.com/mitul-bhatia/flately}{\textit{GitHub}}\sep\ulink{https://frontend-roan-one-suwo5dr71s.vercel.app/}{\textit{Demo}}}
 \vspace{\VBfVI}
 \bitem{Led a 5-person team building a roommate-discovery and housing platform.}
 \bitem{Implemented weighted roommate matching and coordinated cross-module integration.}

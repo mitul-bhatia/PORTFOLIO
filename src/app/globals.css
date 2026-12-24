@@ -1473,6 +1473,15 @@ html[data-motion='off'] .fx-orb {
    frosted glass. Everything here is scoped to html.night.
    ===================================================================== */
 html.night {
+  /* One ground, one step up from it. The whole surface system is these two. */
+  --field-0: #071433;
+  --field-1: #0b1f4b;
+  --field-2: #10275a;
+  --hair: rgb(243 240 232 / 0.1);
+  --hair-strong: rgb(243 240 232 / 0.18);
+  --gold: #c4a037;
+  --emerald-ink: #0f7b5f;
+
   --paper: #071433;
   --paper-soft: rgb(255 255 255 / 0.06);
   --elevated: rgb(255 255 255 / 0.08);
@@ -1497,7 +1506,7 @@ html.night {
   --color-blue: #86a8f5;
   --color-green: #34c39a;
   --color-yellow: #9fb0d6;
-  --glass-bg: linear-gradient(135deg, rgb(255 255 255 / 0.11), rgb(255 255 255 / 0.04));
+  --glass-bg: var(--field-1);
   --glass-line: rgb(255 255 255 / 0.16);
   background: #071433;
   color-scheme: dark;
@@ -1506,34 +1515,9 @@ html.night {
 html.night body {
   background: transparent !important;
 }
-/* Ambient light. It drifts slowly, and scrolling warms it from blue toward sunset. */
-html.night body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(
-      60vw 60vw at 88% -8%,
-      color-mix(in srgb, rgb(217 180 72 / 0.3) calc((1 - var(--sp, 0)) * 100%), rgb(240 128 96 / 0.34)),
-      transparent 70%
-    ),
-    radial-gradient(52vw 52vw at 2% 34%, rgb(52 195 154 / 0.2), transparent 70%),
-    radial-gradient(
-      70vw 70vw at 72% 108%,
-      color-mix(in srgb, rgb(74 112 230 / 0.28) calc((1 - var(--sp, 0)) * 100%), rgb(226 118 140 / 0.3)),
-      transparent 70%
-    );
-  animation: night-breathe 26s ease-in-out infinite alternate;
-}
-@keyframes night-breathe {
-  from {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  to {
-    transform: translate3d(-2%, 2%, 0) scale(1.06);
-  }
+/* The ground is one flat colour. There is no light behind the page. */
+html.night body {
+  background: var(--field-0) !important;
 }
 html.night body::after {
   content: '';
@@ -1548,15 +1532,12 @@ html.night body::after {
 
 /* Glass surface */
 html.night .glass {
-  background: var(--glass-bg);
-  border: 1px solid var(--glass-line);
-  border-radius: 24px;
-  backdrop-filter: blur(22px) saturate(1.5);
-  -webkit-backdrop-filter: blur(22px) saturate(1.5);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.28),
-    inset 0 0 0 1px rgb(255 255 255 / 0.03),
-    0 30px 60px -30px rgb(0 0 0 / 0.6);
+  background: var(--field-1);
+  border: 1px solid var(--hair);
+  border-radius: 20px;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: 0 20px 44px -30px rgb(0 0 0 / 0.7);
 }
 html.night .glass-pill {
   display: inline-flex;
@@ -1661,10 +1642,7 @@ html.night .btn-secondary:hover {
   font-stretch: 108%;
 }
 .night-name .hero-word:nth-child(2) > span {
-  background: linear-gradient(100deg, #f4f1e8 10%, #e8c867 95%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--ink);
 }
 .night-role {
   margin-top: 2rem;
@@ -1835,4 +1813,258 @@ html[data-motion='off'].night body::before {
   html.night .contact-band {
     border-radius: 26px;
   }
+}
+/* =====================================================================
+   Night surface system, rebuilt flat.
+
+   One ground. One second tone. Hairlines. One accent.
+   No gradient behind content: no radial glow mesh, no gradient text,
+   no frosted blur pretending there is light behind the page.
+   ===================================================================== */
+html.night {
+  /* Ground and the one step up from it */
+  --field-0: #071433; /* page ground */
+  --field-1: #0b1f4b; /* band / raised surface */
+  --field-2: #10275a; /* pressed / hover, used sparingly */
+  --hair: rgb(243 240 232 / 0.1);
+  --hair-strong: rgb(243 240 232 / 0.18);
+
+  /* Ink and accent */
+  --ink: #f3f0e8;
+  --muted: #a8b4ce;
+  --gold: #c4a037;
+  --gold-ink: #d9b448;
+  --emerald: #128566;
+  --emerald-ink: #0f7b5f;
+
+  /* Map the existing names onto the flat set */
+  --paper: var(--field-0);
+  --paper-soft: var(--field-1);
+  --elevated: var(--field-2);
+  --rule: var(--hair);
+  --color-paper: var(--field-0);
+  --color-panel: var(--field-1);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--hair);
+  --color-red: var(--gold-ink);
+  --color-blue: #86a8f5;
+  --color-green: #34c39a;
+  --color-yellow: #9fb0d6;
+  --red: var(--gold);
+  --red-ink: var(--gold-ink);
+  --green: var(--emerald);
+  --green-ink: #34c39a;
+
+  --glass-bg: var(--field-1);
+  --glass-line: var(--hair);
+
+  background: var(--field-0);
+  color: var(--ink);
+}
+
+/* The light is gone. The ground is one colour. */
+html.night body {
+  background: var(--field-0) !important;
+}
+html.night body::before {
+  content: none;
+  background: none;
+  animation: none;
+}
+/* Paper grain stays: it is material, not light. */
+html.night body::after {
+  opacity: 0.32;
+}
+
+/* Surfaces: solid, separated by hairlines and one value step */
+html.night .glass {
+  background: var(--field-1);
+  border: 1px solid var(--hair);
+  border-radius: 20px;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: 0 20px 44px -30px rgb(0 0 0 / 0.7);
+}
+html.night .glass-pill {
+  background: var(--field-1);
+  border: 1px solid var(--hair);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
+}
+.pill-dot {
+  background: #34c39a;
+  box-shadow: none;
+}
+
+/* Header: same ground as the page, closed by a hairline */
+html.night .site-header {
+  background: var(--field-0);
+  border-bottom: 1px solid var(--hair);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+html.night .site-footer {
+  background: var(--field-1) !important;
+  border-top: 1px solid var(--hair);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* Buttons: solid fills, no glass */
+html.night .btn {
+  border-radius: 6px;
+  border-width: 1px;
+}
+html.night .btn-primary {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--field-0);
+}
+html.night .btn-primary:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--field-0);
+}
+html.night .btn-secondary {
+  border-color: var(--hair-strong);
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  color: var(--ink);
+}
+html.night .btn-secondary:hover {
+  background: var(--field-1);
+  border-color: var(--hair-strong);
+  color: var(--ink);
+}
+
+/* The name is ink. The accent is used once, on the role. */
+.night-name .hero-word:nth-child(2) > span {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: var(--ink);
+}
+.night-role {
+  color: var(--gold);
+}
+
+/* Project shots sit on a plain plate */
+html.night .shot-frame {
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid var(--hair);
+  background: var(--field-1);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: 0 24px 50px -36px rgb(0 0 0 / 0.8);
+}
+html.night .shot-frame img {
+  border-radius: 6px;
+}
+
+/* Metrics become plain cells inside one rule */
+html.night .metric-row {
+  gap: 0;
+  border: 1px solid var(--hair);
+  border-radius: 8px;
+  overflow: hidden;
+}
+html.night .metric-row > div {
+  padding: 1.1rem 1.25rem !important;
+  border: 0 !important;
+  border-left: 1px solid var(--hair) !important;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+html.night .metric-row > div:first-child {
+  border-left: 0 !important;
+}
+
+/* Experience: the one band that steps up a tone */
+html.night .exp-board {
+  --color-paper: var(--ink);
+  background: var(--field-1) !important;
+  color: var(--ink);
+  border-block: 1px solid var(--hair);
+}
+html.night .exp-board ol {
+  border-top-color: var(--hair);
+  border-radius: 0;
+}
+
+/* Lists: rules, not glass */
+html.night .reading-list,
+html.night .branch-list {
+  border-top-width: 1px;
+  border-top-color: var(--hair);
+  padding: 0.5rem 0;
+  background: transparent;
+}
+html.night .reading-list > li,
+html.night .branch-list > li {
+  border-color: var(--hair) !important;
+}
+html.night .branch-list a:hover {
+  background: var(--field-1);
+  border-radius: 6px;
+}
+html.night .cap-card {
+  padding: 1.75rem !important;
+  border-top-width: 1px !important;
+  border-top-color: var(--hair) !important;
+}
+
+/* Closing band: solid emerald, gold rule, no inner light */
+html.night .contact-band {
+  --paper: var(--emerald-ink);
+  --color-paper: var(--emerald-ink);
+  --color-ink: #f3f0e8;
+  --color-muted: #e8f3ee;
+  --color-rule: rgb(243 240 232 / 0.28);
+  margin: 0 var(--gutter) clamp(2rem, 5vw, 4rem);
+  border: 1px solid rgb(243 240 232 / 0.14);
+  border-top: 4px solid var(--gold);
+  border-radius: 8px;
+  background: var(--emerald-ink);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
+  max-width: 1280px;
+}
+@media (min-width: 1400px) {
+  html.night .contact-band {
+    margin-inline: auto;
+  }
+}
+html.night .contact-band .fx-pour {
+  display: none !important;
+}
+
+/* Tighter fold: the hero does not need to hold light any more */
+.night-hero {
+  min-height: min(78vh, 740px);
+}
+/* The site's four-line rule closes the hero. Structure, not decoration. */
+html.night .night-hero {
+  border-bottom: 1px solid var(--hair);
+  padding-bottom: calc(clamp(3rem, 8vw, 6rem) + 4px);
+  position: relative;
+}
+html.night .night-hero::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 4px;
+  background: linear-gradient(
+    to bottom,
+    var(--gold-ink) 0 1px,
+    #86a8f5 1px 2px,
+    #34c39a 2px 3px,
+    #9fb0d6 3px 4px
+  );
 }

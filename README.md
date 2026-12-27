@@ -36,7 +36,7 @@ Built with **Next.js App Router**, **TypeScript**, and **Tailwind CSS**. Built f
 - `/work/loan-classifier` — Secondary: GEN AI Tabular Loan Classifier (XGBoost, LlamaIndex)
 - `/work/f1-strategy` — Secondary: Formula 1 Strategy Intelligence (744K+ rows)
 - `/work/vulnswarm` — Secondary: Autonomous Repo CVE Remediation
-- `/about` — Dossier, Canonical Bio (CGPA 9.65 / 10.0), 4 Methodologies, Academics, CP
+- `/about` — Dossier, Canonical Bio (CGPA 9.2 / 10.0), 4 Methodologies, Academics, CP
 - `/skills` — Technical inventory grouped into skill clusters
 - `/contact` — Direct channels, resume PDF, verified GitHub/LinkedIn/LeetCode/Codeforces
 
@@ -64,5 +64,5 @@ npm test
 
 ## Verified Invariants
 
-- **CGPA**: Strictly **9.65 / 10.0** everywhere.
+- **CGPA**: Strictly **9.2 / 10.0** everywhere.
 - **Factual Integrity**: Derived solely from `plan/02-SOURCE-OF-TRUTH.md`.

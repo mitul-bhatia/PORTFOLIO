@@ -100,10 +100,10 @@ export const PROFILE: Profile = {
     'VulnSwarm',
   ],
   github: 'https://github.com/mitul-bhatia',
-  linkedin: 'https://linkedin.com/in/mitul-bhatia',
+  linkedin: 'https://www.linkedin.com/in/mitul-bhatia-449731300',
   x: 'https://x.com/mitulb05',
-  leetcode: 'https://leetcode.com/mitul-bhatia',
-  codeforces: 'https://codeforces.com/profile/mitul-bhatia',
+  leetcode: 'https://leetcode.com/u/mitulbhatia/',
+  codeforces: 'https://codeforces.com/profile/mitul_bhatia',
   degree: 'B.Tech in Artificial Intelligence',
   school: 'Newton School of Technology, Rishihood University',
   years: '2024 - 2028',
@@ -118,8 +118,8 @@ export const PROFILE: Profile = {
     percentage: '95.0%',
   },
   ratings: {
-    leetcode: '1400+',
-    codeforces: '900+',
+    leetcode: '1,424',
+    codeforces: '921',
   },
   aiStudio: {
     tenure: '2025 - 2026',
@@ -156,8 +156,8 @@ export const PROFILE: Profile = {
       context: 'Remote · AI-agent social media platform',
       skills: ['CrewAI', 'LangGraph', 'Python', 'Multi-Agent', 'Asyncio'],
       details: [
-        'Worked on a five-agent pipeline covering onboarding, research, creative briefs, generation and review.',
-        'Built human-reviewed content workflows for two channels (LinkedIn and X), with scheduling and publishing.',
+        'Worked on the agent pipeline covering onboarding, research, creative briefs, generation and review.',
+        'Supported human-reviewed content workflows for two channels (LinkedIn and X), with scheduling and publishing.',
       ],
     },
     {

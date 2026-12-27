@@ -34,11 +34,11 @@ export const PROJECTS: Project[] = [
     isFlagship: true,
     problem:
       'A four-agent remediation pipeline. It triages Semgrep findings with AST awareness, writes a patch, reviews it and opens the pull request. Exploit checks run inside a locked-down Docker container.',
-    stack: ['FastAPI', 'Python', 'LangChain', 'Semgrep', 'React', 'Next.js', 'Docker'],
+    stack: ['FastAPI', 'Python', 'Semgrep', 'React', 'Next.js', 'Docker'],
     metrics: [
       { label: 'Agents in the loop', value: '4' },
-      { label: 'Tests in CI', value: '15' },
-      { label: 'Repo map, 3.7k lines', value: '36 ms' },
+      { label: 'Tests in the suite', value: '47' },
+      { label: 'Repo map, 5.3k lines', value: '33 ms' },
     ],
     reflection:
       'Finder, Engineer, Reviewer and PR Creator each have one job, so the path from a finding to a pull request can be read end to end.',

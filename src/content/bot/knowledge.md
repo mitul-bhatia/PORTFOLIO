@@ -1,6 +1,6 @@
 # Mitul Bhatia Portfolio Notebook
 
-This notebook follows the supplied September 2026 resume. If a detail is not listed here or in the structured portfolio content, do not invent it.
+This notebook follows the current resume. If a detail is not listed here or in the structured portfolio content, do not invent it.
 
 ## Profile
 
@@ -10,7 +10,7 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 - Email: mitul.bhatia2024@nst.rishihood.edu.in
 - Location: Dehradun, Uttarakhand, India
 - GitHub: https://github.com/mitul-bhatia
-- LinkedIn: https://linkedin.com/in/mitul-bhatia
+- LinkedIn: https://www.linkedin.com/in/mitul-bhatia-449731300
 - X: https://x.com/mitulb05
 
 ## Education
@@ -19,10 +19,16 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 - 2024 - 2028
 - CGPA: 9.2 / 10.0
 - Currently in Semester 5
-- LeetCode: 1400+
-- Codeforces: 900+
+- LeetCode: 1,424
+- Codeforces: 921
 
 ## Experience
+
+### eBibil Technologies
+
+- AI Engineering Intern, Oct 2026 - Present, Remote
+- AI model training for client and internal projects, and web development across client-facing and internal applications
+- B2B sales-funnel automation and workflow automation for repetitive business tasks
 
 ### Kolably
 
@@ -48,7 +54,7 @@ This notebook follows the supplied September 2026 resume. If a detail is not lis
 
 - Four-agent remediation pipeline: Finder, Engineer, Reviewer, PR Creator
 - FastAPI, Semgrep, Docker sandbox with no network
-- Six backend test modules covering auth, APIs, webhooks, adversarial inputs, sandbox isolation and end to end
+- 47 tests across nine backend modules covering auth, agents, APIs, webhooks, adversarial inputs, sandbox isolation, scanner behaviour, indexing scale and end to end
 
 ### Flately
 

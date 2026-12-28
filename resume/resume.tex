@@ -33,11 +33,14 @@
 \def\VGoldRule{1.992bp}    % glue, measured: gold bar 13.95bp below the name baseline
 \def\VContactA{4.982bp}    % glue, measured: contact line 1 15.94bp below the bar
 \def\VContactB{0.996bp}    % contact line 1 to contact line 2
+\def\VContactC{0.996bp}    % contact line 2 to contact line 3
+\def\SG{9.0bp}% distributed section-gap stretch
 \def\VSecGapI{8.812bp}     % last body baseline to a section heading baseline
 \def\VSecGapII{4.532bp}
 \def\VSecGapIII{3.050bp}
 \def\VSecGapIV{3.053bp}
 \def\VSecGapV{4.393bp}
+\def\VSecGapVI{4.393bp}
 \def\VSecRuleGap{-6.477bp} % heading baseline to the rule (rule sits 5.23bp below it)
 \def\VSecFirstI{5.281bp}   % rule to the first line of the section (14.20bp below the rule)
 \def\VSecFirstII{5.291bp}
@@ -47,7 +50,6 @@
 \def\VEntryEduI{-0.499bp}  % between education entries
 \def\VEntryEduII{-0.498bp}
 \def\VEntryExpII{4.095bp}  % last bullet of an experience entry to the next entry
-\def\VEntryExpIII{4.096bp}
 \def\VEntryProjII{3.217bp} % last bullet of a project to the next project
 \def\VEntryProjIII{3.218bp}
 \def\VLinksI{-0.647bp}     % entry head to its link row
@@ -64,7 +66,7 @@
 
 % ---------- structure ----------
 \newcommand{\sechead}[1]{%
-  {\color{navy}\fontsize{11}{13}\selectfont\bfseries\scshape #1\par}%
+  {\color{navy}\fontsize{10.6}{12.6}\selectfont\bfseries #1\par}%
   \vspace{\VSecRuleGap}%
   {\color{navy}\rule{\textwidth}{0.5pt}\par}%
 }
@@ -89,101 +91,106 @@
   \raisebox{\BulletRise}{\color{egreen}\fontsize{7}{7}\selectfont$\bullet$}%
   \hspace*{\BulletSep}\ #1\par}}
 
+\pdfinfo{
+  /Title (Mitul Bhatia - Resume)
+  /Author (Mitul Bhatia)
+  /Subject (Resume: AI engineering internships and projects)
+  /Keywords (AI engineering, machine learning, LangGraph, RAG, FastAPI, Python, backend)
+  /Creator (Mitul Bhatia)
+}
+\pdfsuppressptexinfo=15
+\pdfinfoomitdate=1
+
 \begin{document}
 
 \vspace*{\VTop}
-{\centering{\color{navy}\fontsize{25}{30}\selectfont\scshape Mitul Bhatia\par}}
+{\centering{\color{navy}\fontsize{24}{29}\selectfont\bfseries Mitul Bhatia\par}}
 \vspace{\VGoldRule}
 {\centering{\color{gold}\rule{90.709bp}{1.096bp}\par}}
 \vspace{\VContactA}
-{\centering{\fontsize{9}{11}\selectfont +91 76686 46665\sep\ulink{mailto:mitul.bhatia2024@nst.rishihood.edu.in}{mitul.bhatia2024@nst.rishihood.edu.in}\sep Dehradun, Uttarakhand\par}}
+{\centering{\fontsize{9}{11}\selectfont +91 76686 46665\sep\ulink{mailto:mitulb120@gmail.com}{mitulb120@gmail.com}\sep Dehradun, Uttarakhand\par}}
 \vspace{\VContactB}
-{\centering{\fontsize{9}{11}\selectfont\color{egreen}\ulink{https://github.com/mitul-bhatia}{github.com/mitul-bhatia}\sep\ulink{https://www.linkedin.com/in/mitul-bhatia-449731300}{linkedin.com/in/mitul-bhatia-449731300}\par}}
+{\centering{\fontsize{9}{11}\selectfont\color{egreen}\ulink{https://www.mitulb95.dev}{mitulb95.dev}\sep\ulink{https://github.com/mitul-bhatia}{github.com/mitul-bhatia}\sep\ulink{https://www.linkedin.com/in/mitul-bhatia-449731300}{linkedin.com/in/mitul-bhatia-449731300}\par}}
+\vspace{\VContactC}
 {\centering{\fontsize{9}{11}\selectfont\color{egreen}\ulink{https://leetcode.com/u/mitulbhatia/}{leetcode.com/u/mitulbhatia}\sep\ulink{\detokenize{https://codeforces.com/profile/mitul_bhatia}}{codeforces.com/profile/mitul\_bhatia}\par}}
 
-\vspace{\VSecGapI}
+\vspace{\dimexpr\VSecGapI+\SG\relax}
 \sechead{Education}
 \vspace{\VSecFirstI}
-\subhead{Newton School of Technology, Rishihood University}{2024 -- 2028}{B.Tech, Artificial Intelligence (CGPA 9.2 / 10.0)}{Sonipat, Haryana}
+\subhead{Newton School of Technology, Rishihood University}{2024 -- 2028}{B.Tech, Artificial Intelligence (CGPA \textbf{9.2} / 10.0)}{Sonipat, Haryana}
 \vspace{\VEntryEduI}
 \subhead{Shri Chaitanya High School (CBSE)}{2023 -- 2024}{Intermediate, Class XII (8.1 / 10.0)}{}
 \vspace{\VEntryEduII}
 \subhead{St. Joseph's Academy, Dehradun (ICSE)}{2021 -- 2022}{Matriculation, Class X (95.0\%)}{}
 
-\vspace{\VSecGapII}
-\sechead{Experience}
-\vspace{\VSecFirstII}
-\subhead{eBibil Technologies}{Oct 2026 -- Dec 2026}{AI Engineering Intern}{Remote}
-\vspace{\VBfI}
-\bitem{Contribute to AI model training for client and internal projects.}
-\bitem{Support web development across client-facing and internal applications.}
-\bitem{Develop B2B sales-funnel automation workflows to support business operations.}
-\bitem{Streamline repetitive business tasks through workflow automation.}
-\vspace{\VEntryExpII}
-\subhead{Kolably}{Jul 2026 -- Sep 2026}{Software Developer \& QA Tester}{Remote}
-\vspace{\VBfII}
-\bitem{Performed functional QA across creator-brand campaign-management workflows.}
-\bitem{Validated end-to-end user journeys to identify workflow and usability defects.}
-\bitem{Documented defect reports to support issue triage and resolution.}
-\bitem{Tagged feature requests to support backlog prioritization.}
-\vspace{\VEntryExpIII}
-\subhead{Raindeer.social}{May 2026 -- Jul 2026}{Core AI Contributor}{Remote}
-\vspace{\VBfIII}
-\bitem{Supported LangGraph orchestration for agent-state transitions.}
-\bitem{Supported brand-context propagation and AI-generated draft review.}
-\bitem{Integrated structured agent handoffs across content workflows.}
-\bitem{Supported human-in-the-loop approvals and publishing workflows.}
-
-\vspace{\VSecGapIII}
-\sechead{Projects}
-\vspace{\VSecFirstIII}
-\projhead{AEGIS}{Agentic vulnerability remediation}{May 2026}
-\vspace{\VLinksI}
-\projlinks{\ulink{https://github.com/mitul-bhatia/Aegis}{\textit{GitHub}}\sep\ulink{https://aegis-ecru-eta.vercel.app/}{\textit{Demo}}}
-\vspace{\VBfIV}
-\bitem{Built a 4-agent pipeline for automated vulnerability remediation.}
-\bitem{Used AST-aware SAST triage to guide targeted patch generation.}
-\bitem{Connected patch review with pull-request creation in the remediation workflow.}
-\bitem{Added 47 tests across 9 backend modules covering auth, APIs, webhooks, adversarial inputs, sandbox isolation and E2E.}
-\vspace{\VEntryProjII}
-\projhead{Agrovers}{Bilingual soil guidance assistant}{Apr 2026}
-\vspace{\VLinksII}
-\projlinks{\ulink{https://github.com/mitul-bhatia/agrovers_wow}{\textit{GitHub}}\sep\ulink{https://agrovers-wow-tau.vercel.app/}{\textit{Demo}}}
-\vspace{\VBfV}
-\bitem{Built Hindi and English soil guidance in 2 languages, with Whisper speech-to-text and cached gTTS speech output.}
-\bitem{Generated 3-agent PDF reports covering soil, crop and fertilizer recommendations.}
-\bitem{Added FAISS retrieval and integrated 3 LLM providers.}
-\vspace{\VEntryProjIII}
-\projhead{Flately}{Roommate and housing platform}{Mar 2026}
-\vspace{\VLinksIII}
-\projlinks{\ulink{https://github.com/mitul-bhatia/flately}{\textit{GitHub}}\sep\ulink{https://frontend-roan-one-suwo5dr71s.vercel.app/}{\textit{Demo}}}
-\vspace{\VBfVI}
-\bitem{Led a 5-person team building a roommate-discovery and housing platform.}
-\bitem{Implemented weighted roommate matching and coordinated cross-module integration.}
-\bitem{Built a 7-model data layer with JWT and Google OAuth authentication.}
-\bitem{Enabled mutual opt-in messaging with real-time Socket.IO communication.}
-
-\vspace{\VSecGapIV}
+\vspace{\dimexpr\VSecGapII+\SG\relax}
 \sechead{Technical Skills}
 \vspace{\VSkillsFirst}
 {\BODY\renewcommand{\arraystretch}{\SkillStretch}%
 \begin{tabular}{@{}p{109.155bp}@{}l@{}}
 \textbf{Languages} & Python, TypeScript, JavaScript, SQL \\
-\textbf{AI and Retrieval} & LangGraph, LangChain, CrewAI, RAG, LLMs \\
+\textbf{AI and Retrieval} & LangGraph, LangChain, RAG, FAISS, Whisper speech-to-text \\
 \textbf{Backend and Data} & FastAPI, Node.js, Express, PostgreSQL, MongoDB, Prisma ORM, Pydantic \\
 \textbf{DevOps} & Docker, Docker Compose, GitHub Actions, Git \\
 \textbf{Frontend} & React, Next.js, Redux, Tailwind CSS \\
 \textbf{QA and Testing} & pytest, Vitest, Playwright, Semgrep; API and unit testing \\
-\textbf{Problem Solving} & Data Structures and Algorithms \\
 \end{tabular}\par}
 
-\vspace{\VSecGapV}
+\vspace{\dimexpr\VSecGapIII+\SG\relax}
+\sechead{Experience}
+\vspace{\VSecFirstII}
+\subhead{eBibil Technologies}{Oct 2026 -- Dec 2026}{AI Engineering Intern}{Remote}
+\vspace{\VBfI}
+\bitem{Trained and evaluated AI models for client projects, and shipped web features across customer-facing and internal apps.}
+\bitem{Automated B2B sales-funnel and repetitive business workflows, removing manual handoffs between teams and tools.}
+\vspace{\VEntryExpII}
+\subhead{Kolably}{Jul 2026 -- Sep 2026}{Software Developer \& QA Tester}{Remote}
+\vspace{\VBfII}
+\bitem{Ran functional QA across creator-brand campaign-management workflows and validated end-to-end user journeys.}
+\bitem{Logged reproducible defect reports for engineering triage, and tagged feature requests to keep the backlog prioritized.}
+
+\vspace{\dimexpr\VSecGapIV+\SG\relax}
+\sechead{Projects}
+\vspace{\VSecFirstIII}
+\projhead{AEGIS}{Agentic vulnerability remediation}{Apr 2026}
+\vspace{\VLinksI}
+\projlinks{\ulink{https://github.com/mitul-bhatia/Aegis}{\textit{GitHub}}\sep\ulink{https://aegis-ecru-eta.vercel.app/}{\textit{Demo}}}
+\vspace{\VBfIV}
+\bitem{Built a \textbf{4-agent} pipeline that finds, patches, reviews and ships vulnerability fixes as pull requests on the target repo.}
+\bitem{Routed Semgrep and OWASP findings through AST-aware triage, so only real vulnerabilities reach patch generation.}
+\bitem{Ran every generated patch inside an isolated Docker sandbox before opening GitHub pull requests from webhook events.}
+\bitem{\textbf{47 tests} across \textbf{9 backend modules} cover auth, APIs, webhooks, adversarial input, sandbox isolation and E2E flows.}
+\vspace{\VEntryProjII}
+\projhead{Flately}{Roommate and housing platform}{Mar 2026}
+\vspace{\VLinksII}
+\projlinks{\ulink{https://github.com/mitul-bhatia/flately}{\textit{GitHub}}\sep\ulink{https://frontend-roan-one-suwo5dr71s.vercel.app/}{\textit{Demo}}}
+\vspace{\VBfV}
+\bitem{Led a \textbf{5-person} team building a roommate-discovery and housing platform, owning architecture and integration.}
+\bitem{Directed weighted preference matching, with per-match explanations for why two users fit, over a \textbf{7-model} Prisma layer.}
+\bitem{Shipped mutual opt-in messaging over Socket.IO, where a match opens a live chat behind JWT and Google OAuth.}
+\bitem{Covered matching, discovery, chat and auth with \textbf{53} Vitest tests across the Node backend and React frontend.}
+\vspace{\VEntryProjIII}
+\projhead{Agrovers}{Bilingual soil-guidance assistant}{Nov 2025}
+\vspace{\VLinksIII}
+\projlinks{\ulink{https://github.com/mitul-bhatia/agrovers_wow}{\textit{GitHub}}\sep\ulink{https://agrovers-wow-tau.vercel.app/}{\textit{Demo}}}
+\vspace{\VBfVI}
+\bitem{Built Hindi and English soil guidance in \textbf{2 languages}, with Whisper speech-to-text and cached gTTS voice replies.}
+\bitem{Retrieved from \textbf{484 FAISS chunks} across 10 documents, and generated \textbf{3-agent} PDF reports on soil, crop and fertilizer.}
+\bitem{Integrated 3 LLM providers (Groq, Gemini, Ollama) behind one adapter, with \textbf{108 tests} on validation and retrieval.}
+\bitem{Scores \textbf{hit@3 96\%} (23 of 24) on a labelled retrieval eval tuned on the same set, so it is a baseline, not a holdout.}
+
+\vspace{\dimexpr\VSecGapV+\SG\relax}
 \sechead{Coursework and Achievements}
 \vspace{\VCourseFirst}
 \bitem{\textbf{Coursework:} DBMS, Computer Networks, Generative AI, Deep Learning, Advanced Machine Learning.}
-\bitem{\textbf{LeetCode:} rating 1,424, 81 solved (39 Easy, 33 Medium, 9 Hard). \textbf{Codeforces:} rating 921 (peak 921), 10 solved.}
+\bitem{\textbf{LeetCode:} 1,424 contest rating in 4 contests, 92 solved (40 Easy, 42 Medium, 10 Hard). \textbf{Codeforces:} 921, 10 solved.}
 \bitem{Rishihood AI Studio: selected as 1 of 2 teams university-wide; GPU-cluster access for AI research.}
 \bitem{Selected for the WorldQuant BRAIN Consultant Program through quantitative alpha research.}
-\bitem{Active Hacktoberfest contributor.}
+
+\vspace{\dimexpr\VSecGapVI+\SG\relax}
+\sechead{Extracurricular}
+\vspace{\VCourseFirst}
+\bitem{\textbf{Raindeer.social, Core AI Contributor} (May -- Jul 2026): LangGraph agent orchestration for \textbf{5+ client accounts}.}
+\bitem{\textbf{Open source:} \textbf{3 pull requests} (2 approved, unmerged) and 2 bug reports in kubeflow/sdk and krkn-chaos/krkn-ai.}
 
 \end{document}

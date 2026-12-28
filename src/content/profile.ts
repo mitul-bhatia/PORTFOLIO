@@ -130,7 +130,7 @@ export const PROFILE: Profile = {
     {
       role: 'AI Engineering Intern',
       organization: 'eBibil Technologies',
-      tenure: 'Oct 2026 - Present',
+      tenure: 'Oct 2026 - Dec 2026',
       context: 'Current role · AI model training and business automation',
       skills: ['Python', 'Model training', 'Web development', 'Workflow automation'],
       details: [

@@ -164,10 +164,6 @@ const portfolioJsonLd = {
         'Redis',
         'AI Security & Guardrails',
       ],
-      worksFor: {
-        '@type': 'Organization',
-        name: 'eBibil Technologies',
-      },
       mainEntityOfPage: SITE_URL,
     },
     {

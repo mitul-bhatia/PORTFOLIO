@@ -26,7 +26,7 @@ This notebook follows the current resume. If a detail is not listed here or in t
 
 ### eBibil Technologies
 
-- AI Engineering Intern, Oct 2026 - Present, Remote
+- AI Engineering Intern, Oct 2026 - Dec 2026, Remote
 - AI model training for client and internal projects, and web development across client-facing and internal applications
 - B2B sales-funnel automation and workflow automation for repetitive business tasks
 

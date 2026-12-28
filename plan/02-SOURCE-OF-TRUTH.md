@@ -21,7 +21,7 @@ If copy, the bot, SEO, or a case study disagree with this file, **this file wins
 | Location | Dehradun, Uttarakhand, India |
 | Domain | https://mitulbhatia.dev |
 | GitHub | https://github.com/mitul-bhatia |
-| LinkedIn | https://linkedin.com/in/mitul-bhatia |
+| LinkedIn | https://linkedin.com/in/mitul-bhatia-449731300 |
 | LeetCode | https://leetcode.com/mitul-bhatia |
 | Codeforces | https://codeforces.com/profile/mitul-bhatia |
 

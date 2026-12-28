@@ -131,7 +131,7 @@ export const PROFILE: Profile = {
       role: 'AI Engineering Intern',
       organization: 'eBibil Technologies',
       tenure: 'Oct 2026 - Dec 2026',
-      context: 'Current role · AI model training and business automation',
+      context: 'Most recent role · AI model training and business automation',
       skills: ['Python', 'Model training', 'Web development', 'Workflow automation'],
       details: [
         'Work on AI model training for client and internal projects, alongside web development across client-facing and internal applications.',
@@ -180,9 +180,9 @@ export const PROFILE: Profile = {
   positioning:
     'I build AI and backend systems and I care whether they hold up. Below is the work I would show you first.',
   bio:
-    'I am an AI and full-stack engineering student at Newton School of Technology, Rishihood University, and currently an AI engineering intern at eBibil Technologies. My work spans agent orchestration, retrieval systems, backend APIs, and real-time product experiences.\n\nI care about the parts that make an AI system dependable: clear state, useful guardrails, grounded retrieval, and software that remains understandable after the demo.',
+    'I am an AI and full-stack engineering student at Newton School of Technology, Rishihood University, and most recently an AI engineering intern at eBibil Technologies. My work spans agent orchestration, retrieval systems, backend APIs, and real-time product experiences.\n\nI care about the parts that make an AI system dependable: clear state, useful guardrails, grounded retrieval, and software that remains understandable after the demo.',
   resumeSummary:
-    'AI and full-stack engineering student, currently an AI engineering intern at eBibil Technologies, with earlier startup experience at Kolably (software development and QA) and Raindeer.social (AI contributor), hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, with a 9.2 CGPA at Newton School of Technology.',
+    'AI and full-stack engineering student, most recently an AI engineering intern at eBibil Technologies, with earlier startup experience at Kolably (software development and QA) and Raindeer.social (AI contributor), hands-on work across multi-agent systems, RAG pipelines, FastAPI, React, and real-time infrastructure, with a 9.2 CGPA at Newton School of Technology.',
   metaDescription:
     'Official portfolio of Mitul Bhatia (mitulb95) — AI and Full-Stack Engineer. Building agentic systems, LangGraph multi-agent workflows, RAG pipelines, FastAPI services, and production web applications.',
   openGraphDescription:

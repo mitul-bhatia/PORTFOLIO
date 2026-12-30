@@ -148,7 +148,7 @@ Proof: High-throughput asynchronous services wrapping event loops on autoscaling
 - Reflection: Implement horizontal Redis Pub/Sub scaling across WebSocket worker instances to handle high concurrent chat volume with zero message loss.
 - Nodes: Client Dispatch → Socket.IO Gateway → Redis Pub/Sub → Scoring Engine → Match Resolver
 - GitHub: https://github.com/mitul-bhatia/flately
-- Live: https://frontend-roan-one-suwo5dr71s.vercel.app/
+- Live: https://flately-web.onrender.com
 
 ### Flagship 03 — Agrovers
 

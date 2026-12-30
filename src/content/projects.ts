@@ -63,7 +63,7 @@ export const PROJECTS: Project[] = [
     stack: ['React 19', 'Redux Toolkit', 'Express 5', 'MongoDB Atlas', 'Socket.IO', 'Redis', 'Node.js'],
     metrics: [
       { label: 'Data-layer models', value: '7' },
-      { label: 'Tests passing', value: '53' },
+      { label: 'Tests passing', value: '103' },
       { label: 'Team size, led', value: '5' },
     ],
     reflection:
@@ -76,7 +76,7 @@ export const PROJECTS: Project[] = [
       { id: '05', number: '05', label: 'Match Resolver' },
     ],
     githubUrl: 'https://github.com/mitul-bhatia/flately',
-    liveUrl: 'https://frontend-roan-one-suwo5dr71s.vercel.app/',
+    liveUrl: 'https://flately-web.onrender.com',
     image: '/assets/projects/flately.jpg',
   },
   {

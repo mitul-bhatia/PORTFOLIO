@@ -42,6 +42,13 @@ export const PROJECTS: Project[] = [
     ],
     reflection:
       'Commands are pinned to exact typed output, so an ambiguous request is rejected instead of guessed at, and a stale revision is refused rather than overwriting newer work.',
+    nodes: [
+      { id: '01', number: '01', label: 'Chart Surface' },
+      { id: '02', number: '02', label: 'Command Parse' },
+      { id: '03', number: '03', label: 'Typed Output' },
+      { id: '04', number: '04', label: 'Preview Batch' },
+      { id: '05', number: '05', label: 'Axum API' },
+    ],
     liveUrl: 'https://pivot-trading-ide.vercel.app/',
   },
   {

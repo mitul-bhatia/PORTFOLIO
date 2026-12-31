@@ -87,6 +87,12 @@
   --line-ink: var(--yellow-ink);
   --on-line: var(--ink);
 }
+.line-crimson {
+  /* Pivot's own hue. Deliberately not var(--red), which is the site accent and gold on the navy band. */
+  --line: #bf4a3c;
+  --line-ink: #ef8b7d;
+  --on-line: #ffffff;
+}
 
 html {
   background: var(--paper);

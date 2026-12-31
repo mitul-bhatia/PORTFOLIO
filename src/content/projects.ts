@@ -50,6 +50,7 @@ export const PROJECTS: Project[] = [
       { id: '05', number: '05', label: 'Axum API' },
     ],
     liveUrl: 'https://pivot-trading-ide.vercel.app/',
+    image: '/assets/projects/pivot.jpg',
   },
   {
     slug: 'aegis',

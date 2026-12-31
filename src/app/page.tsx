@@ -30,7 +30,7 @@ export default function HomePage() {
               Selected systems
             </h2>
             <p className="t-lead mt-4 max-w-[52ch] text-muted">
-              Three projects, each drawn as the pipeline it actually runs. Watch a request travel the line, then open
+              Four projects, each drawn as the pipeline it actually runs. Watch a request travel the line, then open
               the case study.
             </p>
           </div>

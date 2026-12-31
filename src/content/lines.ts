@@ -1,4 +1,4 @@
-export type LineColor = 'red' | 'blue' | 'green' | 'yellow';
+export type LineColor = 'red' | 'blue' | 'green' | 'yellow' | 'crimson';
 
 export interface ProjectLine {
   color: LineColor;
@@ -6,8 +6,9 @@ export interface ProjectLine {
   bullet: string;
 }
 
-/** Every project runs on a line. The three flagships each own a colour. */
+/** Every project runs on a line. The four flagships each own a colour. */
 const PROJECT_LINES: Record<string, ProjectLine> = {
+  pivot: { color: 'crimson', bullet: 'P' },
   aegis: { color: 'red', bullet: 'A' },
   flately: { color: 'blue', bullet: 'F' },
   agrovers: { color: 'green', bullet: 'G' },

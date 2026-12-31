@@ -37,8 +37,8 @@ export const PROJECTS: Project[] = [
     stack: ['TypeScript', 'Rust', 'Axum', 'Postgres'],
     metrics: [
       { label: 'Timeframes', value: '4' },
-      { label: 'Chart commands pinned', value: '54' },
-      { label: 'Tests', value: '107' },
+      { label: 'Chart commands pinned', value: '65' },
+      { label: 'Tests', value: '135' },
     ],
     reflection:
       'Commands are pinned to exact typed output, so an ambiguous request is rejected instead of guessed at, and a stale revision is refused rather than overwriting newer work.',

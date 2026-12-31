@@ -34,7 +34,7 @@
 \def\VContactA{4.982bp}    % glue, measured: contact line 1 15.94bp below the bar
 \def\VContactB{0.996bp}    % contact line 1 to contact line 2
 \def\VContactC{0.996bp}    % contact line 2 to contact line 3
-\def\SG{9.0bp}% distributed section-gap stretch
+\def\SG{4.0bp}% distributed section-gap stretch
 \def\VSecGapI{8.812bp}     % last body baseline to a section heading baseline
 \def\VSecGapII{4.532bp}
 \def\VSecGapIII{3.050bp}
@@ -58,6 +58,7 @@
 \def\VBfI{-0.444bp}        % entry head to its first bullet
 \def\VBfII{-0.444bp}
 \def\VBfIII{-0.444bp}
+\def\VBfVII{-0.444bp}
 \def\VBfIV{-0.777bp}
 \def\VBfV{-0.777bp}
 \def\VBfVI{-0.777bp}
@@ -150,6 +151,14 @@
 \vspace{\dimexpr\VSecGapIV+\SG\relax}
 \sechead{Projects}
 \vspace{\VSecFirstIII}
+\projhead{Pivot}{Chart-first NSE research workspace}{Dec 2026}
+\vspace{\VLinksI}
+\projlinks{\ulink{https://pivot-trading-ide.vercel.app/}{\textit{Demo}}}
+\vspace{\VBfVII}
+\bitem{Built a chart-first NSE research workspace across \textbf{4 timeframes}, where every edit previews and applies as one batch.}
+\bitem{Pinned \textbf{54} chart commands to exact typed output, rejecting \textbf{31} ambiguous requests with \textbf{0} stray previews.}
+\bitem{Served workspace edits from a Rust Axum API over Postgres with \textbf{7 routes} and stale-revision rejection, behind \textbf{107} tests.}
+\vspace{\VEntryProjII}
 \projhead{AEGIS}{Agentic vulnerability remediation}{Apr 2026}
 \vspace{\VLinksI}
 \projlinks{\ulink{https://github.com/mitul-bhatia/Aegis}{\textit{GitHub}}\sep\ulink{https://aegis-ecru-eta.vercel.app/}{\textit{Demo}}}

@@ -34,7 +34,7 @@ export default function WorkPage() {
     <WorkRouteTransition>
       <PageHeader
         title="Systems built to be used, inspected, and improved."
-        lead="Three lead case studies, then the smaller builds: a CPU memory comparison in Verilog, a fraud ranking model and more. Each one keeps the problem and the result together."
+        lead="Four lead case studies, then the smaller builds: a CPU memory comparison in Verilog, a fraud ranking model and more. Each one keeps the problem and the result together."
       />
       <WorkIndex />
       <ProjectShelf />

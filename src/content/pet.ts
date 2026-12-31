@@ -40,7 +40,7 @@ export interface TourStop {
 
 export const TOUR: TourStop[] = [
   { path: '/', target: 'hero', say: "This is Mitul. AI and full-stack engineer. I'm the one who knows where everything is." },
-  { path: '/', target: 'selected-systems', say: 'Three flagship systems, each with the problem, the architecture and a measured result.' },
+  { path: '/', target: 'selected-systems', say: 'Four flagship systems, each with the problem, the architecture and a measured result.' },
   { path: '/work', target: 'work-filters', say: 'The full work index. Filter by stack if you only care about agents or real-time stuff.' },
   { path: '/work/aegis', target: 'metrics', say: 'AEGIS. Four agents, nine backend test modules, a sandbox with no network. Yes, I checked.' },
   { path: '/work/aegis', target: 'pipeline', say: 'Five stages from payload ingest to sanitized output. This is the part people ask about.' },

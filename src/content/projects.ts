@@ -28,6 +28,23 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    slug: 'pivot',
+    title: 'Pivot',
+    tag: 'Chart-First Trading Research',
+    isFlagship: true,
+    problem:
+      'A chart-first research workspace for NSE instruments. Every edit previews before it applies, so a change lands as one batch instead of a stream of half-applied steps.',
+    stack: ['TypeScript', 'Rust', 'Axum', 'Postgres'],
+    metrics: [
+      { label: 'Timeframes', value: '4' },
+      { label: 'Chart commands pinned', value: '54' },
+      { label: 'Tests', value: '107' },
+    ],
+    reflection:
+      'Commands are pinned to exact typed output, so an ambiguous request is rejected instead of guessed at, and a stale revision is refused rather than overwriting newer work.',
+    liveUrl: 'https://pivot-trading-ide.vercel.app/',
+  },
+  {
     slug: 'aegis',
     title: 'AEGIS',
     tag: 'Multi-Agent AI Security & Guardrail Engine',

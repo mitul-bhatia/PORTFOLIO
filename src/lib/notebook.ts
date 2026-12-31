@@ -276,7 +276,7 @@ export function localRecordAnswer(prompt: string, route = '/'): LocalAnswer | nu
   }
   if (includesAny(query, ['project', 'projects', 'portfolio', 'built', 'made', 'work'])) {
     return {
-      text: `${PROJECTS.length} documented projects. The three lead case studies are AEGIS (agentic security), Flately (real-time product engineering), and Agrovers (retrieval-grounded agriculture).`,
+      text: `${PROJECTS.length} documented projects. The four lead case studies are Pivot (chart-first trading research), AEGIS (agentic security), Flately (real-time product engineering), and Agrovers (retrieval-grounded agriculture).`,
       actions: [{ type: 'navigate', path: '/work', label: 'Browse all work', target: 'lead-case-studies' }],
     };
   }
